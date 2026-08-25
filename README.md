@@ -23,9 +23,9 @@ stundā rakstītais kods. Ārpus GitHub nekas nav jāmeklē.
 | [01](01-vide-un-pamati/) | Darba vide, Git, mainīgie, zarošanās | 14 |
 | [02](02-cikli/) | Cikli un algoritmiskā domāšana | 14 |
 | [03](03-funkcijas/) | Funkcijas, koda stils, specifikācija | 16 |
-| 04 | Saraksti un vārdnīcas | 18 |
-| 05 | Simbolu virknes un datnes | 16 |
-| 06 | Testēšana, atkļūdošana, noslēguma projekts | 22 |
+| [04](04-saraksti-un-vardnicas/) | Saraksti un vārdnīcas | 18 |
+| [05](05-virknes-un-datnes/) | Simbolu virknes un datnes | 16 |
+| [06](06-testesana-un-projekts/) | Testēšana, atkļūdošana, noslēguma projekts | 22 |
 
 - [Kursa programma un sasniedzamie rezultāti](kurss/programma.md)
 - [Gada plāns](kurss/plans.md)
