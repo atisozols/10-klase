@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env
+
+# Skolēnu iesniegtie darbi netiek glabāti publiskā repozitorijā
+iesniegumi/
+
+# Pārbaudes un formatīvie darbi netiek publicēti, kamēr darbs nav noticis.
+# Kad darbs ir uzrakstīts, pārvieto to uz vertesana/atklats/ un komitē.
+*/vertesana/*
+!*/vertesana/README.md
+!*/vertesana/atklats/
+!*/vertesana/atklats/**

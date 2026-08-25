@@ -202,8 +202,8 @@ class Punkts:
         return (dx * dx + dy * dy) ** 0.5
 
 
-# p1 = Punkts(0, 0)
-# p2 = Punkts(3, 4)
+p1 = Punkts(0, 0)
+p2 = Punkts(3, 4)
 # print(p1.attalums_lidz(p2))   # 5.0
 
 
@@ -235,16 +235,16 @@ class Punkts:
 # 8. UZDEVUMI — PAMATI
 # ============================================================
 
-class Gramata:
-    def __init__(self, virsraksts, autors, lapas):
-        self.virsraksts = virsraksts
-        self.autors = autors
-        self.lapas = lapas
+# class Gramata:
+#     def __init__(self, virsraksts, autors, lapas):
+#         self.virsraksts = virsraksts
+#         self.autors = autors
+#         self.lapas = lapas
 
-    def apraksts(self):
-        return f"{self.virsraksts} - {self.autors} ({self.lapas} lpp.)"
+#     def apraksts(self):
+#         return f"{self.virsraksts} - {self.autors} ({self.lapas} lpp.)"
     
-g = Gramata("Baltā grāmata", "Rainis", 240)
+# g = Gramata("Baltā grāmata", "Rainis", 240)
 # print(g.apraksts())  # "Baltā grāmata - Rainis (240 lpp.)"
 
 
@@ -348,11 +348,11 @@ class Kvadratvienadojums:
         return (self.a * x ** 2) + (self.b * x) + self.c
 
 a = Kvadratvienadojums(1, -4, 3)
-print(a)
-print(len(a.saknes()))
-print(a.saknes())
-print(a.x_virsotne())
-print(a.y_virsotne())
+# print(a)
+# print(len(a.saknes()))
+# print(a.saknes())
+# print(a.x_virsotne())
+# print(a.y_virsotne())
 
 class Temperaturas:
     # Atribūts: merijumi (saraksts ar skaitļiem).
@@ -385,31 +385,127 @@ class Balsojums:
 # ============================================================
 
 class Laiks:
-    # Atribūti: stundas, minutes.
-    # __init__ parametros saņem stundas un minūtes.
-    # pieskait_minutes(m) — pieskaita m minūtes.
-    #   Ja minūtes pārsniedz 59, pareizi pārnes uz stundām.
-    #   Ja stundas pārsniedz 23, sāk no 0 (kā pulkstenis).
-    # teksts() — atgriež formātu "HH:MM" (piemēram, "09:05").
-    #
-    # Piemēri:
-    # t = Laiks(9, 45)
-    # t.pieskait_minutes(30)
-    # t.teksts()        -> "10:15"
-    # t = Laiks(23, 50)
-    # t.pieskait_minutes(20)
-    # t.teksts()        -> "00:10"
-    pass
+    def __init__(self, hours, minutes):
+        self.h = hours
+        self.m = minutes
+
+    def pieskaitit_minutes(self, minutes):
+        self.m += minutes
+        self.h += (self.m // 60)
+        self.m = self.m % 60
+        self.h = self.h % 24
+
+    def __str__(self):
+        hours = str(self.h)
+        minutes = str(self.m)
+
+        if len(hours) < 2:
+            hours = "0" + hours
+
+        if len(minutes) < 2:
+            minutes = "0" + minutes
+
+        return f"{hours}:{minutes}"
+
+    def __add__(self, other):
+        if isinstance(other, Laiks):
+            minutes = self.m + other.m
+            hours = self.h + other.h + (minutes // 60)
+            minutes = minutes % 60
+            hours = hours % 24
+            return Laiks(hours, minutes)
+        else:
+            raise Exception("Objects are of different type")
+
+t1 = Laiks(13, 30)
+t2 = Laiks(2, 50)
+t3 = t1 + t2 # 16:20
+t3.pieskaitit_minutes(45)
+t3.pieskaitit_minutes(600)
+print(t3)
+
+class Vektors:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    def length(self):
+        return (self.x ** 2 + self.y ** 2) ** 0.5
+
+    def __str__(self):
+        return f"({self.x}, {self.y})"
+
+    def __add__(self, other):
+        if isinstance(other, Vektors): # isinstance pārbauda, vai mainīgais other ir ar tipu Vektors
+           resulting_x = self.x + other.x
+           resulting_y = self.y + other.y
+           return Vektors(resulting_x, resulting_y)
+        else:
+            raise Exception("Objects are of different type")
+
+v1 = Vektors(5, 3)
+v2 = Vektors(2, 4)
+v3 = v1 + v2
+# print(v1, v2, v3)
+# print(v3.length())
+
+
+class Gramata:
+    def __init__(self, virsraksts, autors, lapas):
+        self.virsraksts = virsraksts
+        self.autors = autors
+        self.lapas = lapas
+
+    def apraksts(self):
+        return f"{self.virsraksts} - {self.autors} ({self.lapas} lpp.)"
 
 
 class Biblioteka:
-    # Atribūts: gramatas (saraksts ar Gramata objektiem).
-    # pievienot(gramata) — pievieno grāmatu sarakstam.
-    # meklet_pec_autora(autors) — atgriež sarakstu ar visām
-    #   tāda autora grāmatām.
-    # kopeja_lapu_skaits() — atgriež visu grāmatu lapu summu.
-    # biezakais_autors() — atgriež autoru, kura grāmatu ir visvairāk.
-    pass
+    def __init__(self):
+        self.gramatas: list[Gramata] = [] # nofiksējam sarakstu uz specifiski grāmatas tipu
+
+    def pievienot(self, gramata):
+        self.gramatas.append(gramata)
+        return True
+
+    def meklet_pec_autora(self, autors):
+        result = []
+        for gramata in self.gramatas:
+            if gramata.autors == autors:
+                result.append(gramata)
+        return result
+
+    def kopejais_lapu_skaits(self):
+        sum = 0
+        for gramata in self.gramatas:
+            sum += gramata.lapas
+        return sum
+
+    def biezhakais_autors(self):
+        biezhumi = {}
+
+        for gramata in self.gramatas:
+            biezhumi[gramata.autors] = biezhumi.get(gramata.autors, 0) + 1
+
+        max_skaits = 0
+        max_autors = ""
+        for autors, biezhums in biezhumi.items():
+            if biezhums > max_skaits:
+                max_skaits = biezhums
+                max_autors = autors
+
+        return max_autors
+
+g1 = Gramata("Baltā grāmata", "Rainis", 240)
+g2 = Gramata("Zelta zirgs", "Rainis", 240)
+g3 = Gramata("Raudupiete", "Rūdolfs Blaumanis", 123)
+
+biblio = Biblioteka()
+biblio.pievienot(g1)
+biblio.pievienot(g2)
+biblio.pievienot(g3)
+print("biežākais autors:", biblio.biezhakais_autors())
+print(biblio.kopejais_lapu_skaits())
 
 
 class Klase:
@@ -523,6 +619,15 @@ class Trijsturis:
 
 
 class Cilindrs:
+    def __init__(self, radiuss, augstums):
+        self.radiuss = radiuss
+        self.augstums = augstums
+
+    def ir_augstaks_neka(self, cits):
+        if self.augstums > cits.augstums:
+            return True
+        else:
+            return False
     # Atribūti: radiuss, augstums.
     # __init__ saņem rādiusu un augstumu.
     # pamata_laukums() — atgriež apļa pamata laukumu (pi * r * r).
@@ -539,4 +644,8 @@ class Cilindrs:
     # c.pamata_laukums()        -> 12.56636
     # c.tilpums()               -> 62.8318
     # c.virsmas_laukums()       -> 87.96452
-    pass
+
+c1 = Cilindrs(4, 6)
+c2 = Cilindrs(3, 8)
+
+# print(c2.ir_augstaks_neka(c1))
