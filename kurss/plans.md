@@ -10,8 +10,8 @@ numuru stundā: **10-007-3**. Datumu kolonnu aizpildi, kad ir zināms stundu sar
 | Bloks | Stundas | Nedēļas | Noslēgums |
 | --- | --- | --- | --- |
 | [01. Darba vide, Git, mainīgie, zarošanās](../01-vide-un-pamati/) | 10-001 – 10-014 | 1.–5. | **SV1** (10-014) |
-| 02. Cikli un algoritmiskā domāšana | 10-015 – 10-028 | 5.–10. | **SV2** (10-028) |
-| 03. Funkcijas, koda stils, specifikācija | 10-029 – 10-044 | 10.–15. | **SV3** (10-043, 10-044) |
+| [02. Cikli un algoritmiskā domāšana](../02-cikli/) | 10-015 – 10-028 | 5.–10. | **SV2** (10-028) |
+| [03. Funkcijas, koda stils, specifikācija](../03-funkcijas/) | 10-029 – 10-044 | 10.–15. | **SV3** (10-043, 10-044) |
 
 ## 2. semestris
 
@@ -39,4 +39,4 @@ aizņem ilgāk. Ja tās paliek pāri — papildu projekta darbs vai olimpiādes 
 | SV6 | 06 | 10-099, 10-100 | **Dators** — projekts un aizstāvēšana | 80 min |
 
 Formatīvās pārbaudes: FV1 (10-008, dators), FV2 (10-013, papīrs), FV3 (10-018, papīrs),
-FV4 (10-026, dators).
+FV4 (10-026, dators), FV5 (10-033, dators), FV6 (10-040, papīrs).

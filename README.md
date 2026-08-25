@@ -21,8 +21,8 @@ stundā rakstītais kods. Ārpus GitHub nekas nav jāmeklē.
 | Bloks | Tēma | Stundas |
 | --- | --- | --- |
 | [01](01-vide-un-pamati/) | Darba vide, Git, mainīgie, zarošanās | 14 |
-| 02 | Cikli un algoritmiskā domāšana | 14 |
-| 03 | Funkcijas, koda stils, specifikācija | 16 |
+| [02](02-cikli/) | Cikli un algoritmiskā domāšana | 14 |
+| [03](03-funkcijas/) | Funkcijas, koda stils, specifikācija | 16 |
 | 04 | Saraksti un vārdnīcas | 18 |
 | 05 | Simbolu virknes un datnes | 16 |
 | 06 | Testēšana, atkļūdošana, noslēguma projekts | 22 |
