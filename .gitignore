@@ -6,14 +6,3 @@ node_modules/
 
 # Skolēnu iesniegtie darbi netiek glabāti publiskā repozitorijā
 iesniegumi/
-
-# Pārbaudes darbi netiek publicēti, kamēr darbs nav noticis.
-# Pēc darba variantu pārvieto uz atklats/ un komitē.
-*/fv/*
-!*/fv/README.md
-!*/fv/atklats/
-!*/fv/atklats/**
-*/sv/*
-!*/sv/README.md
-!*/sv/atklats/
-!*/sv/atklats/**

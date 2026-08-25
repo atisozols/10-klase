@@ -54,19 +54,20 @@ atsevišķi pēc šī apraksta (tāda pati skala kā centralizētajā eksāmenā
 
 ## Kur glabājas darbi
 
-Katrā blokā ir divi katalogi:
+Pārbaudes darbu varianti un vērtēšanas kritēriji **neatrodas šajā repozitorijā vispār**.
+Tie ir atsevišķā privātā repozitorijā `sv-fv`:
 
-| Katalogs | Kas tajā ir | Publisks? |
-| --- | --- | --- |
-| `fv/` | formatīvās pārbaudes (15 min, bez ballēm) | nē |
-| `sv/` | pārbaudes darba varianti un vērtēšanas kritēriji | nē |
-| `fv/atklats/`, `sv/atklats/` | jau notikušie darbi kā treniņu materiāls | jā |
+```
+sv-fv/10-klase/fv/   FV1, FV2 …   formatīvās pārbaudes
+sv-fv/10-klase/sv/   SV1 …        varianti A un B, kritēriji un atbildes
+```
 
-Stundu ikdienas uzdevumi **nav** šajos katalogos — tie ir bloka `README.md` pie attiecīgās
+Stundu ikdienas uzdevumi **nav** pārbaudes darbi — tie ir bloka `README.md` pie attiecīgās
 stundas un ir publiski pieejami.
 
-Pēc darba norises variantu pārvieto uz `atklats/` un komitē. Vērtēšanas kritēriji un
-atbildes netiek atklātas nekad.
+Formatīvās pārbaudes netiek publicētas tāpēc, ka iepriekš redzams uzdevums nemēra neko:
+skolēns var atnākt ar jau sagatavotu risinājumu. Ja gribi kādu variantu vēlāk padarīt par
+treniņu materiālu, nokopē to uz bloka katalogu. Kritērijus un atbildes nekopē nekad.
 
 ## Uzlabošana
 
