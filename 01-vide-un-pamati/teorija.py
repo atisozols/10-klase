@@ -7,6 +7,7 @@
 #
 # Programmas palaišana:  python3 pamati.py
 # Dokumentācija:         https://docs.python.org/3/
+# Komentārs  # ?  nozīmē: vispirms uzmini, ko rinda izvadīs, tikai tad palaid.
 # ============================================================
 
 
@@ -66,11 +67,11 @@ ir_skolens = True    # bool
 # print(str(42) + "1")      # 421  — skaitlis par tekstu
 # print(float("3.5") * 2)   # 7.0
 
-# Uzmanību! Šī ir kļūda — tekstu un skaitli nevar saskaitīt:
-# print("5" + 5)
+# Kā tu domā, kas notiks šeit?
+# print("5" + 5)            # ?
 
 # Un šis nostrādā, bet varbūt ne tā, kā gaidīts:
-# print("5" * 3)            # 555
+# print("5" * 3)            # ?
 
 
 # ============================================================

@@ -6,6 +6,7 @@
 #
 #   saraksts (list)   — vērtības pēc kārtas, piekļuve pēc INDEKSA
 #   vārdnīca (dict)   — vērtības pēc nosaukuma, piekļuve pēc ATSLĒGAS
+# Komentārs  # ?  nozīmē: vispirms uzmini, ko rinda izvadīs, tikai tad palaid.
 # ============================================================
 
 
@@ -25,8 +26,8 @@ vardi = ["Anna", "Roberts", "Elza"]
 # print(skaitli[-2])      # 16  — priekšpēdējais
 # print(len(skaitli))     # 5   — cik elementu
 
-# Pēdējā elementa indekss ir len - 1, tāpēc šis ir kļūda:
-# print(skaitli[len(skaitli)])     # IndexError
+# Pēdējā elementa indekss ir len - 1. Kas notiks šeit?
+# print(skaitli[len(skaitli)])     # ?
 
 
 # ============================================================
@@ -154,8 +155,9 @@ def lielakais(saraksts):
 # s.sort(reverse=True)
 # print(s)                 # [9, 5, 2, 1]
 
-# Bieža kļūda:
-# s = s.sort()             # s tagad ir None!
+# Bieža kļūda. Kāda vērtība pēc šīs rindas ir s?
+# s = s.sort()
+# print(s)                 # ?
 
 
 # ============================================================
@@ -186,7 +188,7 @@ tabula = [
 atzimes = {"Anna": 8, "Roberts": 6, "Elza": 9}
 
 # print(atzimes["Anna"])           # 8
-# print(atzimes["Kaspars"])        # KeyError — tādas atslēgas nav
+# print(atzimes["Kaspars"])        # ?   tādas atslēgas vārdnīcā nav
 
 # get() ir drošāks — atgriež None vai doto noklusējuma vērtību:
 # print(atzimes.get("Kaspars"))            # None

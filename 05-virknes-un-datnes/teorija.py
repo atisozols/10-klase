@@ -7,6 +7,7 @@
 #
 # Datne (file) ir vieta, kur dati paliek arī pēc tam, kad
 # programma ir aizvērta.
+# Komentārs  # ?  nozīmē: vispirms uzmini, ko rinda izvadīs, tikai tad palaid.
 # ============================================================
 
 
@@ -22,8 +23,8 @@ vards = "Programmesana"
 # print(vards[-1])       # a
 # print(len(vards))      # 13
 
-# Virkni MAINĪT NEVAR — šī ir kļūda:
-# vards[0] = "X"         # TypeError
+# Kas notiks, ja mēģinām nomainīt vienu simbolu?
+# vards[0] = "X"         # ?
 
 # Var izveidot jaunu virkni:
 # vards = "X" + vards[1:]

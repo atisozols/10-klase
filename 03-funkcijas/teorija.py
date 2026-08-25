@@ -6,6 +6,7 @@
 #   - nerakstīt vienu un to pašu kodu vairākas reizes;
 #   - sadalīt programmu mazākos, saprotamākos gabalos;
 #   - pārbaudīt katru gabalu atsevišķi.
+# Komentārs  # ?  nozīmē: vispirms uzmini, ko rinda izvadīs, tikai tad palaid.
 # ============================================================
 
 
@@ -71,8 +72,8 @@ def atgriez_summu(a, b):
 
 
 # izvada_summu(4, 5)          # ekrānā parādās 9
-# x = izvada_summu(4, 5)      # ekrānā parādās 9, bet x ir None!
-# print(x)
+# x = izvada_summu(4, 5)      # kāda vērtība nonāk x?
+# print(x)                    # ?
 
 # y = atgriez_summu(4, 5)     # ekrānā neparādās nekas
 # print(y * 2)                # 18 — ar atgriezto vērtību var rēķināt
@@ -82,7 +83,7 @@ def atgriez_summu(a, b):
 #     if n < 0:
 #         return "Negativs"
 #     return "Pozitivs vai nulle"
-#     print("Sis nekad neizpildisies")
+#     print("Vai si rinda izpildisies?")     # ?
 
 # Funkcija, kas atgriež True/False, lieliski der if iekšā:
 def ir_para(n):
