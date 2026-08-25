@@ -199,7 +199,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-008 · Praktikums: aprēķinu programmas
-`prakse` · FV1
+`prakse` · FV1 (dators)
 
 **Tēma:** Praktikums: aprēķinu programmas.
 **SR:** Uzraksta programmu, kas nolasa datus, veic aprēķinu un izvada rezultātu.
@@ -208,7 +208,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Gaita**
 - 5' — uzdevumu nolasīšana, kritēriju pārrunāšana
 - 30' — patstāvīgs darbs, skolotājs konsultē individuāli
-- 5' — **FV1**: trīs īsi uzdevumi, lai redzētu, kas vēl jāatkārto
+- 5' — **FV1** pie datora: trīs īsi uzdevumi, lai redzētu, kas vēl jāatkārto
 
 **Uzdevumi**
 1. **Kafejnīcas rēķins.** Programma prasa trīs preču cenas, saskaita tās, aprēķina 10 %
@@ -332,7 +332,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Mājasdarbs:** 2. uzdevums
 
 ## 10-013 · Kļūdas, stils un komentāri
-`jaukta` · FV2
+`jaukta` · FV2 (papīrs)
 
 **Tēma:** Kļūdu paziņojumu lasīšana. Koda pieraksta stils un komentāri.
 **SR:** Izlasa kļūdas paziņojumu un izlabo kļūdu; noformē kodu atbilstoši labās prakses principiem.
@@ -383,10 +383,9 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Standarts:** viss bloks
 
 **Gaita**
-- 15' — rakstiskā daļa bez datora
-- 25' — praktiskā daļa pie datora, commit ik pēc 10 minūtēm
+- 40' — darbs uz papīra, datori aizvērti; kods jāraksta ar roku
 
-**Materiāli:** SV1 — divi varianti (skat. `kurss/vertesana.md`)
+**Materiāli:** SV1 — divi varianti, papīra darbs (skat. `kurss/vertesana.md`)
 
 **Mājasdarbs:** —
 
@@ -400,5 +399,8 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
   Komandrinda un licences ienāk 03. blokā.
 - **`input()` atgriež tekstu.** Bloka biežākā kļūda. 10-006 un 10-007 vairākas reizes
   jāatgriežas pie `int(input(...))`.
+- **Papīrs un dators nejaucas.** Pārbaudes darbs ir vai nu viens, vai otrs. Ja datori ir
+  vaļā, tad prasība “neizpildi kodu” nav izpildāma. Šī bloka SV1 ir papīra darbs, tāpēc
+  10-013 jāpaspēj pavingrināties rakstīt kodu ar roku uz tāfeles vai burtnīcā.
 - **Atkāpes.** Python atkāpe nav noformējums, bet sintakse. 10-010 tam jāvelta atsevišķs
   brīdis, citādi 02. blokā ar cikliem būs haoss.

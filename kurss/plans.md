@@ -31,12 +31,12 @@ aizņem ilgāk. Ja tās paliek pāri — papildu projekta darbs vai olimpiādes 
 
 | Nr. | Bloks | Stunda | Forma | Ilgums |
 | --- | --- | --- | --- | --- |
-| SV1 | 01 | 10-014 | Rakstiskā daļa + programmēšana pie datora | 40 min |
-| SV2 | 02 | 10-028 | Rakstiskā daļa + programmēšana pie datora | 40 min |
-| SV3 | 03 | 10-043, 10-044 | Programma pēc specifikācijas | 80 min |
-| SV4 | 04 | 10-062 | Rakstiskā daļa + programmēšana pie datora | 40 min |
-| SV5 | 05 | 10-078 | Rakstiskā daļa + programmēšana pie datora | 40 min |
-| SV6 | 06 | 10-099, 10-100 | Pārbaudes darbs + projekta aizstāvēšana | 80 min |
+| SV1 | 01 | 10-014 | **Papīrs** | 40 min |
+| SV2 | 02 | 10-028 | **Papīrs** | 40 min |
+| SV3 | 03 | 10-043, 10-044 | **Dators** — programma pēc specifikācijas | 80 min |
+| SV4 | 04 | 10-062 | **Papīrs** | 40 min |
+| SV5 | 05 | 10-078 | **Papīrs** | 40 min |
+| SV6 | 06 | 10-099, 10-100 | **Dators** — projekts un aizstāvēšana | 80 min |
 
-Pirms katra SV blokā ir vismaz viens formatīvais darbs (FV) tajā pašā formātā, bet bez
-vērtējuma ballēs: 01. blokā — 10-008 un 10-013.
+Formatīvās pārbaudes: FV1 (10-008, dators), FV2 (10-013, papīrs), FV3 (10-018, papīrs),
+FV4 (10-026, dators).

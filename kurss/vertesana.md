@@ -8,24 +8,48 @@
 | **Formatīvā (FV)** | Bloka vidū, katru otro nedēļu | Atgriezeniskā saite, apguves līmenis (i/ni, %) |
 | **Summatīvā (SV)** | Bloka noslēgumā | 10 ballu skala |
 
-## Summatīvo darbu forma
+## Darbu forma
 
-Noklusējuma forma ir **pārbaudes darbs ar diviem variantiem**, klātienē, ar noteiktu laiku.
-Iemesls ir vienkāršs: pārbaudes darbs parāda, ko skolēns **pats** zina un prot. Projektā
-vienmēr ir vairāk laika, palīgu un rīku, tāpēc projekts vērtē citu — spēju novest darbu
-līdz galam.
+Katrs pārbaudes darbs ir **vai nu papīra, vai datora darbs**. Šos divus veidus nekad
+neapvieno vienā darbā: ja dators ir vaļā praktiskajai daļai, tad prasība “neizpildi kodu”
+nav izpildāma, un tāds uzdevums vairs neko nemēra.
 
-Katrs pārbaudes darbs sastāv no divām daļām:
+### Papīra darbs
 
-1. **Rakstiskā daļa** (bez datora) — koda lasīšana un izpildes izsekošana, kļūdas
-   atrašana, jēdzieni, īss koda fragments uz papīra.
-2. **Praktiskā daļa** (pie datora) — programmas rakstīšana pēc dota apraksta.
+Dators ir aizvērts. Skolēns raksta ar roku:
 
-Darbā **nav atļauti** AI rīki. Atļauta ir Python dokumentācija un w3schools — tieši tā,
-kā to nosaka centralizētā eksāmena programma, lai skolēni pierod pie eksāmena apstākļiem.
+- izseko koda izpildi un pieraksta izvadi;
+- atrod un izlabo kļūdas dotā kodā;
+- skaidro jēdzienus un pamato izvēli;
+- **uzraksta koda fragmentus ar roku**.
 
-Praktiskās daļas laikā kods jāsaglabā (commit) vismaz reizi 10 minūtēs. Darba pieaugums
-commit vēsturē ir daļa no darba.
+Šis ir vienīgais formāts, kas pilnībā pasargā no AI rīkiem, un tas prasa sintaksi no galvas.
+Vērtējot ar roku rakstītu kodu, sīkas sintakses neprecizitātes, kas neietekmē loģiku
+(viena aizmirsta kols, trūkstošas pēdiņas), atskaita ne vairāk kā 1 punktu no uzdevuma.
+
+### Datora darbs
+
+Skolēns raksta un palaiž programmu pēc dotas specifikācijas. Atļauta Python dokumentācija un
+w3schools — tieši tā, kā to nosaka centralizētā eksāmena programma. **Nav atļauti** AI rīki.
+Kods jāsaglabā repozitorijā vismaz reizi 10 minūtēs; darba pieaugums commit vēsturē ir daļa
+no darba.
+
+### Kurā klasē kurš formāts
+
+| | Papīrs | Dators |
+| --- | --- | --- |
+| **10. klase** | SV1, SV2, SV4, SV5 | SV3 (programma pēc specifikācijas), SV6 (projekts) |
+| **11. klase** | tur, kur svarīgs domu gājiens un izpratne | tur, kur rezultāts ir strādājošs risinājums |
+| **12. klase** | pēc situācijas | pārsvarā — jāpierod pie eksāmena apstākļiem |
+
+Formatīvās pārbaudes arī ir vienā formātā katra, bet tur formāta izvēle ir brīvāka:
+papīrs, kad jāpārbauda izpratne, dators, kad jāpārbauda, vai programma strādā.
+
+Papīra darbus izdrukā no `.md` faila (`sv-fv` repozitorijā):
+
+```
+npx md-to-pdf 10-klase/sv/sv1-a.md --config-file pdf-config.js
+```
 
 ## Vērtējuma veidošanās
 

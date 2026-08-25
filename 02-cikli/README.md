@@ -102,16 +102,16 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-018 · Praktikums: aprēķini ar for ciklu
-`prakse` · FV3
+`prakse` · FV3 (papīrs)
 
 **Tēma:** Praktikums: aprēķini ar `for` ciklu.
 **SR:** Patstāvīgi uzraksta programmu, kas ciklā apstrādā skaitļu virkni un izvada rezultātu.
 **Standarts:** T.O.2.4.13. · T.O.2.4.8.
 
 **Gaita**
+- 15' — **FV3** uz papīra, datori vēl aizvērti
 - 5' — uzdevumu nolasīšana
 - 20' — patstāvīgs darbs, skolotājs konsultē individuāli
-- 15' — **FV3**
 
 **Uzdevumi**
 1. **Krājkonts.** Sākumā kontā ir 500 EUR, katru gadu pieaug par 3 %. Izvadi atlikumu pēc
@@ -286,7 +286,7 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-026 · Praktikums: algoritmi ar cikliem
-`prakse` · FV4
+`prakse` · FV4 (dators)
 
 **Tēma:** Praktikums: algoritmi ar cikliem.
 **SR:** Izvēlas uzdevumam piemērotu cikla veidu un realizē algoritmu patstāvīgi.
@@ -295,7 +295,7 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 **Gaita**
 - 5' — uzdevumu nolasīšana
 - 20' — patstāvīgs darbs
-- 15' — **FV4**
+- 15' — **FV4** pie datora
 
 **Uzdevumi**
 1. **Skaitļa apgriešana.** Programma prasa skaitli un izvada to ar cipariem pretējā secībā
@@ -350,10 +350,9 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 **Standarts:** viss bloks
 
 **Gaita**
-- 15' — rakstiskā daļa bez datora
-- 25' — praktiskā daļa pie datora, commit ik pēc 10 minūtēm
+- 40' — darbs uz papīra, datori aizvērti; kods jāraksta ar roku
 
-**Materiāli:** SV2 — divi varianti (skat. `kurss/vertesana.md`)
+**Materiāli:** SV2 — divi varianti, papīra darbs (skat. `kurss/vertesana.md`)
 
 **Mājasdarbs:** —
 
@@ -370,5 +369,8 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - **Ligzdotie cikli un ātrdarbība.** 10-023 un 10-025 beigās uzdotais jautājums par darbību
   skaitu ir pirmais pieskāriens algoritma sarežģītībai. Atbilde nav jāformalizē — pietiek,
   ka skolēns pamana: viens cikls `n` soļi, divi ligzdoti — `n × n`.
+- **Kods ar roku.** SV2 ir papīra darbs, kurā jāuzraksta divas programmas ar roku. Tāpēc
+  vismaz 10-021 un 10-027 daļa uzdevumu jāatrisina burtnīcā, pirms tos raksta datorā —
+  citādi pārbaudes darbā formāts pats par sevi būs pārsteigums.
 - **★ uzdevumi šajā blokā** (pirmskaitlis, Fibonači, palindroms, ciparu summa) ir tiešā veidā
   olimpiādes pirmās kārtas materiāls. Skat. `kurss/zvaigznu-trase.md`.
