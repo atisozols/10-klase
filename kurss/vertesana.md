@@ -54,12 +54,19 @@ atsevišķi pēc šī apraksta (tāda pati skala kā centralizētajā eksāmenā
 
 ## Kur glabājas darbi
 
-Pārbaudes darbu varianti un kritēriji **netiek publicēti** repozitorijā, kamēr darbs nav
-noticis — tie atrodas bloka katalogā `vertesana/`, kas ir izslēgts no versiju vadības.
+Katrā blokā ir divi katalogi:
 
-Kad darbs ir uzrakstīts un atgriezeniskā saite sniegta, variantu pārvieto uz
-`vertesana/atklats/` un komitē. Tā iepriekšējo gadu darbi kļūst par publisku treniņu
-materiālu, bet aktuālais darbs paliek neredzams.
+| Katalogs | Kas tajā ir | Publisks? |
+| --- | --- | --- |
+| `fv/` | formatīvās pārbaudes (15 min, bez ballēm) | nē |
+| `sv/` | pārbaudes darba varianti un vērtēšanas kritēriji | nē |
+| `fv/atklats/`, `sv/atklats/` | jau notikušie darbi kā treniņu materiāls | jā |
+
+Stundu ikdienas uzdevumi **nav** šajos katalogos — tie ir bloka `README.md` pie attiecīgās
+stundas un ir publiski pieejami.
+
+Pēc darba norises variantu pārvieto uz `atklats/` un komitē. Vērtēšanas kritēriji un
+atbildes netiek atklātas nekad.
 
 ## Uzlabošana
 

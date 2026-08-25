@@ -5,7 +5,8 @@
 **Bloka mērķis:** iekārtot darba vietu un izstrādes vidi, uzrakstīt programmu, kas nolasa
 ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versiju vadības sistēmā.
 
-**Kods:** [`kods/pamati.py`](kods/pamati.py) · **Noslēgums:** pārbaudes darbs 10-014
+**Kods:** [`kods/pamati.py`](kods/pamati.py) · **Pārbaudes darbi:** `fv/`, `sv/` (netiek publicēti)
+**Noslēgums:** pārbaudes darbs 10-014
 
 <!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 01-vide-un-pamati/README.md -->
 
@@ -198,7 +199,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-008 · Praktikums: aprēķinu programmas
-`prakse` · formatīvais vērtējums
+`prakse` · `fv/fv1.md`
 
 **Tēma:** Praktikums: aprēķinu programmas.
 **SR:** Uzraksta programmu, kas nolasa datus, veic aprēķinu un izvada rezultātu.
@@ -207,7 +208,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Gaita**
 - 5' — uzdevumu nolasīšana, kritēriju pārrunāšana
 - 30' — patstāvīgs darbs, skolotājs konsultē individuāli
-- 5' — savstarpēja koda pārbaude pēc trim kritērijiem (nosaukumi, formāts, komentāri)
+- 5' — **FV1** (`fv/fv1.md`): trīs īsi uzdevumi, lai redzētu, kas vēl jāatkārto
 
 **Uzdevumi**
 1. **Kafejnīcas rēķins.** Programma prasa trīs preču cenas, saskaita tās, aprēķina 10 %
@@ -331,7 +332,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 **Mājasdarbs:** 2. uzdevums
 
 ## 10-013 · Kļūdas, stils un komentāri
-`jaukta` · formatīvais vērtējums
+`jaukta` · `fv/fv2.md`
 
 **Tēma:** Kļūdu paziņojumu lasīšana. Koda pieraksta stils un komentāri.
 **SR:** Izlasa kļūdas paziņojumu un izlabo kļūdu; noformē kodu atbilstoši labās prakses principiem.
@@ -385,7 +386,7 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 - 15' — rakstiskā daļa bez datora
 - 25' — praktiskā daļa pie datora, commit ik pēc 10 minūtēm
 
-**Materiāli:** `vertesana/` (netiek publicēts; skat. `kurss/vertesana.md`)
+**Materiāli:** `sv/sv1-a.md`, `sv/sv1-b.md` (netiek publicēti; skat. `kurss/vertesana.md`)
 
 **Mājasdarbs:** —
 

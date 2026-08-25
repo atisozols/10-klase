@@ -7,9 +7,13 @@ node_modules/
 # Skolēnu iesniegtie darbi netiek glabāti publiskā repozitorijā
 iesniegumi/
 
-# Pārbaudes un formatīvie darbi netiek publicēti, kamēr darbs nav noticis.
-# Kad darbs ir uzrakstīts, pārvieto to uz vertesana/atklats/ un komitē.
-*/vertesana/*
-!*/vertesana/README.md
-!*/vertesana/atklats/
-!*/vertesana/atklats/**
+# Pārbaudes darbi netiek publicēti, kamēr darbs nav noticis.
+# Pēc darba variantu pārvieto uz atklats/ un komitē.
+*/fv/*
+!*/fv/README.md
+!*/fv/atklats/
+!*/fv/atklats/**
+*/sv/*
+!*/sv/README.md
+!*/sv/atklats/
+!*/sv/atklats/**
