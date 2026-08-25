@@ -5,10 +5,11 @@
 **Bloka mērķis:** izvēlēties uzdevumam piemērotu datu struktūru — sarakstu vai vārdnīcu —
 un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 
-**Kods:** [`kods/saraksti.py`](kods/saraksti.py) · **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
+**Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
+**Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
 **Noslēgums:** SV4 — papīra darbs (10-062)
 
-<!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 04-saraksti-un-vardnicas/README.md -->
+<!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 04-saraksti-un-vardnicas/README.md && python3 bin/darbafails.py 04-saraksti-un-vardnicas -->
 
 | Nr. | Tēma | Sasniedzamais rezultāts |
 | --- | --- | --- |
@@ -36,7 +37,7 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 ---
 
 ## 10-045 · Saraksts
-`prakse` · `kods/saraksti.py` §1
+`prakse` · `teorija.py` §1
 
 **Tēma:** Saraksta jēdziens. Saraksta izveide un elementu indeksēšana.
 **SR:** Izveido sarakstu un piekļūst tā elementiem pēc indeksa.
@@ -58,7 +59,7 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-046 · Saraksta izmaiņas
-`prakse` · `kods/saraksti.py` §2
+`prakse` · `teorija.py` §2
 
 **Tēma:** Elementu pievienošana, ievietošana un izņemšana.
 **SR:** Papildina un maina sarakstu ar `append`, `insert`, `remove` un `pop`.
@@ -71,18 +72,18 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kas notiek, ja izņem elementu, kura nav
 
 **Uzdevumi**
-1. Sākumā `s = [1, 3, 7]`. Pievieno beigās 11, ievieto 5 pozīcijā 1, izņem pēdējo elementu.
+6. Sākumā `s = [1, 3, 7]`. Pievieno beigās 11, ievieto 5 pozīcijā 1, izņem pēdējo elementu.
    Izvadi sarakstu pēc katras darbības.
-2. Programma prasa piecus vārdus un pievieno tos sarakstam. Izvadi sarakstu.
-3. Programma prasa vārdu un izņem to no saraksta, ja tas tur ir; citādi izvada paziņojumu.
-4. Izveido tukšu sarakstu un ar ciklu pievieno tam skaitļu kvadrātus no 1 līdz 10.
-5. ★ Programma izņem no saraksta visus pāra skaitļus. Uzmanies: ja izņem elementus ciklā,
+7. Programma prasa piecus vārdus un pievieno tos sarakstam. Izvadi sarakstu.
+8. Programma prasa vārdu un izņem to no saraksta, ja tas tur ir; citādi izvada paziņojumu.
+9. Izveido tukšu sarakstu un ar ciklu pievieno tam skaitļu kvadrātus no 1 līdz 10.
+10. ★ Programma izņem no saraksta visus pāra skaitļus. Uzmanies: ja izņem elementus ciklā,
    daļa var palikt neapstrādāta — pieraksti komentārā, kāpēc.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 9. uzdevums
 
 ## 10-047 · Sagriešana
-`prakse` · `kods/saraksti.py` §3
+`prakse` · `teorija.py` §3
 
 **Tēma:** Saraksta sagriešana (slicing).
 **SR:** Iegūst saraksta daļu ar sagriešanu, norādot robežas un soli.
@@ -95,17 +96,17 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kāpēc `s[1:4]` neiekļauj ceturto elementu
 
 **Uzdevumi**
-1. Dots `s = [1, 3, 7, 2, 8, 2, 7, 2]`. Izvadi: elementus no indeksa 2 līdz 5 ieskaitot;
+11. Dots `s = [1, 3, 7, 2, 8, 2, 7, 2]`. Izvadi: elementus no indeksa 2 līdz 5 ieskaitot;
    no sākuma līdz indeksam 3; no indeksa 4 līdz beigām.
-2. Izvadi katru otro elementu.
-3. Izvadi sarakstu apgrieztā secībā, izmantojot sagriešanu.
-4. Izvadi pēdējos trīs elementus, nezinot saraksta garumu.
-5. ★ Sadali sarakstu divās aptuveni vienādās daļās un izvadi abas.
+12. Izvadi katru otro elementu.
+13. Izvadi sarakstu apgrieztā secībā, izmantojot sagriešanu.
+14. Izvadi pēdējos trīs elementus, nezinot saraksta garumu.
+15. ★ Sadali sarakstu divās aptuveni vienādās daļās un izvadi abas.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 12. uzdevums
 
 ## 10-048 · Cikls pa sarakstu
-`prakse` · `kods/saraksti.py` §4
+`prakse` · `teorija.py` §4
 
 **Tēma:** Saraksta apstaigāšana ar ciklu.
 **SR:** Apstaigā sarakstu ar `for` ciklu un apstrādā katru elementu.
@@ -118,14 +119,14 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kurš veids lasāmāks un kāpēc
 
 **Uzdevumi**
-1. Izvadi katru saraksta elementu jaunā rindā.
-2. Izvadi katru elementu kopā ar tā indeksu formātā `0: 4`.
-3. Aprēķini saraksta elementu summu ar ciklu (bez `sum()`).
-4. Saskaiti, cik sarakstā ir elementu, kas lielāki par 10.
-5. Izveido jaunu sarakstu, kurā katrs elements ir divreiz lielāks par sākotnējo.
-6. ★ Izvadi tikai tos elementus, kuri ir lielāki par saraksta vidējo vērtību.
+16. Izvadi katru saraksta elementu jaunā rindā.
+17. Izvadi katru elementu kopā ar tā indeksu formātā `0: 4`.
+18. Aprēķini saraksta elementu summu ar ciklu (bez `sum()`).
+19. Saskaiti, cik sarakstā ir elementu, kas lielāki par 10.
+20. Izveido jaunu sarakstu, kurā katrs elements ir divreiz lielāks par sākotnējo.
+21. ★ Izvadi tikai tos elementus, kuri ir lielāki par saraksta vidējo vērtību.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 19. uzdevums
 
 ## 10-049 · Praktikums: saraksti
 `prakse` · FV7 (dators)
@@ -140,17 +141,17 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 15' — **FV7** pie datora
 
 **Uzdevumi**
-1. **Atzīmju analīze.** Programma prasa 10 atzīmes, saglabā tās sarakstā un izvada vidējo,
+22. **Atzīmju analīze.** Programma prasa 10 atzīmes, saglabā tās sarakstā un izvada vidējo,
    augstāko, zemāko un cik ir nepietiekamas (zem 4).
-2. **Iepirkumu grozs.** Programma pieņem preču cenas, līdz ievadīts 0, un izvada kopsummu,
+23. **Iepirkumu grozs.** Programma pieņem preču cenas, līdz ievadīts 0, un izvada kopsummu,
    preču skaitu un dārgāko preci.
-3. ★ **Bez atkārtojumiem.** Programma izveido jaunu sarakstu, kurā katra vērtība parādās
+24. ★ **Bez atkārtojumiem.** Programma izveido jaunu sarakstu, kurā katra vērtība parādās
    tikai vienu reizi, saglabājot pirmās parādīšanās secību.
 
-**Mājasdarbs:** pabeigt 1. uzdevumu
+**Mājasdarbs:** pabeigt 22. uzdevumu
 
 ## 10-050 · Meklēšana sarakstā
-`prakse` · `kods/saraksti.py` §5
+`prakse` · `teorija.py` §5
 
 **Tēma:** Elementa meklēšana sarakstā.
 **SR:** Pārbauda, vai elements ir sarakstā, un atrod tā pozīciju.
@@ -163,16 +164,16 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — cik salīdzinājumu vajag sliktākajā gadījumā?
 
 **Uzdevumi**
-1. Programma prasa skaitli un pasaka, vai tas ir sarakstā.
-2. Programma izvada meklētā elementa indeksu vai `-1`, ja tā nav.
-3. Programma saskaita, cik reižu dotā vērtība parādās sarakstā.
-4. Programma atrod pirmo elementu, kas lielāks par 100, un apstājas.
-5. ★ Programma atrod **visas** pozīcijas, kurās parādās dotā vērtība.
+25. Programma prasa skaitli un pasaka, vai tas ir sarakstā.
+26. Programma izvada meklētā elementa indeksu vai `-1`, ja tā nav.
+27. Programma saskaita, cik reižu dotā vērtība parādās sarakstā.
+28. Programma atrod pirmo elementu, kas lielāks par 100, un apstājas.
+29. ★ Programma atrod **visas** pozīcijas, kurās parādās dotā vērtība.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 27. uzdevums
 
 ## 10-051 · Pamatalgoritmi ar sarakstu
-`prakse` · `kods/saraksti.py` §6
+`prakse` · `teorija.py` §6
 
 **Tēma:** Minimums, maksimums, summa un vidējais saraksta elementiem.
 **SR:** Realizē pamatalgoritmus gan ar ciklu, gan ar iebūvētajām funkcijām.
@@ -185,16 +186,16 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kad izmantot iebūvēto, kad rakstīt pašam
 
 **Uzdevumi**
-1. Atrodi saraksta lielāko un mazāko elementu ar ciklu, tad pārbaudi ar `max()` un `min()`.
-2. Aprēķini vidējo vērtību un izvadi to ar diviem cipariem aiz komata.
-3. Atrodi lielākā elementa indeksu.
-4. Aprēķini, cik elementi ir virs vidējā.
-5. ★ Atrodi otro lielāko elementu vienā ciklā, neizmantojot kārtošanu.
+30. Atrodi saraksta lielāko un mazāko elementu ar ciklu, tad pārbaudi ar `max()` un `min()`.
+31. Aprēķini vidējo vērtību un izvadi to ar diviem cipariem aiz komata.
+32. Atrodi lielākā elementa indeksu.
+33. Aprēķini, cik elementi ir virs vidējā.
+34. ★ Atrodi otro lielāko elementu vienā ciklā, neizmantojot kārtošanu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 32. uzdevums
 
 ## 10-052 · Kārtošana
-`prakse` · `kods/saraksti.py` §7
+`prakse` · `teorija.py` §7
 
 **Tēma:** Saraksta kārtošana ar `sort()` un `sorted()`.
 **SR:** Sakārto sarakstu un skaidro atšķirību starp `sort()` un `sorted()`.
@@ -207,13 +208,13 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — cik darbību veic kārtošana? Kāpēc tā ir dārgāka par meklēšanu?
 
 **Uzdevumi**
-1. Sakārto skaitļu sarakstu augošā un dilstošā secībā.
-2. Sakārto vārdu sarakstu alfabētiski.
-3. Parādi atšķirību: izmanto `sort()` un `sorted()` un izvadi sākotnējo sarakstu pēc katras.
-4. Atrodi trīs lielākos elementus, izmantojot kārtošanu.
-5. ★ Realizē burbuļkārtošanu ar diviem ligzdotiem cikliem un salīdzini rezultātu ar `sorted()`.
+35. Sakārto skaitļu sarakstu augošā un dilstošā secībā.
+36. Sakārto vārdu sarakstu alfabētiski.
+37. Parādi atšķirību: izmanto `sort()` un `sorted()` un izvadi sākotnējo sarakstu pēc katras.
+38. Atrodi trīs lielākos elementus, izmantojot kārtošanu.
+39. ★ Realizē burbuļkārtošanu ar diviem ligzdotiem cikliem un salīdzini rezultātu ar `sorted()`.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 38. uzdevums
 
 ## 10-053 · Saraksta veidošana no ievades
 `prakse`
@@ -229,17 +230,17 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — ko darīt, ja lietotājs neievada neko
 
 **Uzdevumi**
-1. Programma prasa `n` un tad `n` skaitļus, saglabā tos sarakstā un izvada summu.
-2. Programma pieņem skaitļus, līdz ievadīts 0, un izvada tos sakārtotus.
-3. Programma prasa vārdus, līdz ievadīts tukšs teksts, un izvada garāko vārdu.
-4. Papildini 2. uzdevumu ar ievades validāciju.
-5. ★ Programma prasa skaitļus un uzreiz ievieto katru pareizajā vietā, lai saraksts vienmēr
+40. Programma prasa `n` un tad `n` skaitļus, saglabā tos sarakstā un izvada summu.
+41. Programma pieņem skaitļus, līdz ievadīts 0, un izvada tos sakārtotus.
+42. Programma prasa vārdus, līdz ievadīts tukšs teksts, un izvada garāko vārdu.
+43. Papildini 41. uzdevumu ar ievades validāciju.
+44. ★ Programma prasa skaitļus un uzreiz ievieto katru pareizajā vietā, lai saraksts vienmēr
    būtu sakārtots — bez `sort()`.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 42. uzdevums
 
 ## 10-054 · Saraksts sarakstā
-`prakse` · `kods/saraksti.py` §8
+`prakse` · `teorija.py` §8
 
 **Tēma:** Ligzdoti saraksti. Tabulas veida dati.
 **SR:** Glabā tabulas veida datus ligzdotā sarakstā un piekļūst tiem ar diviem indeksiem.
@@ -252,16 +253,16 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kur šādi dati sastopami ikdienā (izklājlapas)
 
 **Uzdevumi**
-1. Izveido 3×3 tabulu un izvadi to rindās.
-2. Izvadi tabulas otrās rindas trešo elementu.
-3. Aprēķini katras rindas summu.
-4. Aprēķini visas tabulas kopsummu.
-5. ★ Atrodi tabulas lielāko elementu un tā pozīciju (rinda un kolonna).
+45. Izveido 3×3 tabulu un izvadi to rindās.
+46. Izvadi tabulas otrās rindas trešo elementu.
+47. Aprēķini katras rindas summu.
+48. Aprēķini visas tabulas kopsummu.
+49. ★ Atrodi tabulas lielāko elementu un tā pozīciju (rinda un kolonna).
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 47. uzdevums
 
 ## 10-055 · Vārdnīca
-`prakse` · `kods/saraksti.py` §9
+`prakse` · `teorija.py` §9
 
 **Tēma:** Vārdnīcas jēdziens. Atslēga un vērtība.
 **SR:** Izveido vārdnīcu un piekļūst vērtībai pēc atslēgas.
@@ -274,17 +275,17 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kad saraksts, kad vārdnīca
 
 **Uzdevumi**
-1. Izveido vārdnīcu ar trim augļiem un to cenām. Izvadi viena augļa cenu.
-2. Izveido vārdnīcu ar skolēnu vārdiem un atzīmēm. Izvadi konkrēta skolēna atzīmi.
-3. Programma prasa vārdu un izvada tā atzīmi vai paziņojumu, ka tāda skolēna nav.
-4. Izmanto `get()` ar noklusējuma vērtību un salīdzini ar tiešo piekļuvi.
-5. ★ Izveido vārdnīcu, kurā vērtība ir saraksts (skolēns un visas viņa atzīmes), un izvadi
+50. Izveido vārdnīcu ar trim augļiem un to cenām. Izvadi viena augļa cenu.
+51. Izveido vārdnīcu ar skolēnu vārdiem un atzīmēm. Izvadi konkrēta skolēna atzīmi.
+52. Programma prasa vārdu un izvada tā atzīmi vai paziņojumu, ka tāda skolēna nav.
+53. Izmanto `get()` ar noklusējuma vērtību un salīdzini ar tiešo piekļuvi.
+54. ★ Izveido vārdnīcu, kurā vērtība ir saraksts (skolēns un visas viņa atzīmes), un izvadi
    viena skolēna vidējo atzīmi.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 52. uzdevums
 
 ## 10-056 · Vārdnīcas izmaiņas
-`prakse` · `kods/saraksti.py` §10
+`prakse` · `teorija.py` §10
 
 **Tēma:** Ierakstu pievienošana, mainīšana un dzēšana vārdnīcā.
 **SR:** Papildina un maina vārdnīcu; pārbauda atslēgas esamību.
@@ -297,17 +298,17 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kāpēc atslēgas ir unikālas
 
 **Uzdevumi**
-1. Pievieno vārdnīcai jaunu ierakstu un izvadi rezultātu.
-2. Nomaini esoša ieraksta vērtību.
-3. Dzēs ierakstu, iepriekš pārbaudot, vai atslēga eksistē.
-4. Programma prasa preces nosaukumu un cenu un pievieno to cenrādim; ja prece jau ir,
+55. Pievieno vārdnīcai jaunu ierakstu un izvadi rezultātu.
+56. Nomaini esoša ieraksta vērtību.
+57. Dzēs ierakstu, iepriekš pārbaudot, vai atslēga eksistē.
+58. Programma prasa preces nosaukumu un cenu un pievieno to cenrādim; ja prece jau ir,
    atjauno cenu un paziņo par to.
-5. ★ Programma apvieno divas vārdnīcas; ja atslēga sakrīt, saglabā lielāko vērtību.
+59. ★ Programma apvieno divas vārdnīcas; ja atslēga sakrīt, saglabā lielāko vērtību.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 58. uzdevums
 
 ## 10-057 · Cikls pa vārdnīcu
-`prakse` · `kods/saraksti.py` §11
+`prakse` · `teorija.py` §11
 
 **Tēma:** Vārdnīcas apstaigāšana ar ciklu.
 **SR:** Apstaigā vārdnīcu un apstrādā gan atslēgas, gan vērtības.
@@ -320,16 +321,16 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kā izvadīt vārdnīcu skaisti
 
 **Uzdevumi**
-1. Izvadi visas atslēgas un vērtības formātā `Anna: 8`.
-2. Aprēķini visu vērtību summu un vidējo.
-3. Atrodi atslēgu ar lielāko vērtību.
-4. Izvadi tikai tos ierakstus, kuru vērtība ir lielāka par vidējo.
-5. ★ Izvadi vārdnīcu, sakārtotu pēc vērtības dilstoši.
+60. Izvadi visas atslēgas un vērtības formātā `Anna: 8`.
+61. Aprēķini visu vērtību summu un vidējo.
+62. Atrodi atslēgu ar lielāko vērtību.
+63. Izvadi tikai tos ierakstus, kuru vērtība ir lielāka par vidējo.
+64. ★ Izvadi vārdnīcu, sakārtotu pēc vērtības dilstoši.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 62. uzdevums
 
 ## 10-058 · Skaitīšana ar vārdnīcu
-`prakse` · `kods/saraksti.py` §12
+`prakse` · `teorija.py` §12
 
 **Tēma:** Biežuma skaitīšana ar vārdnīcu.
 **SR:** Saskaita elementu biežumu, izmantojot vārdnīcu.
@@ -342,13 +343,13 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — kāpēc ar sarakstu tas būtu daudz lēnāk
 
 **Uzdevumi**
-1. Saskaiti, cik reižu katrs skaitlis parādās sarakstā.
-2. Saskaiti, cik reižu katrs burts parādās vārdā.
-3. Atrodi biežāko elementu sarakstā.
-4. Programma prasa vārdus un izvada, cik reižu katrs ir ievadīts.
-5. ★ Izvadi trīs biežākos elementus dilstošā secībā.
+65. Saskaiti, cik reižu katrs skaitlis parādās sarakstā.
+66. Saskaiti, cik reižu katrs burts parādās vārdā.
+67. Atrodi biežāko elementu sarakstā.
+68. Programma prasa vārdus un izvada, cik reižu katrs ir ievadīts.
+69. ★ Izvadi trīs biežākos elementus dilstošā secībā.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 67. uzdevums
 
 ## 10-059 · Praktikums: vārdnīcas
 `prakse` · FV8 (papīrs)
@@ -363,14 +364,14 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 20' — patstāvīgs darbs
 
 **Uzdevumi**
-1. **Klases žurnāls.** Vārdnīca glabā skolēnu vārdus un atzīmju sarakstus. Programma izvada
+70. **Klases žurnāls.** Vārdnīca glabā skolēnu vārdus un atzīmju sarakstus. Programma izvada
    katra vidējo atzīmi un klases vidējo.
-2. **Balsošana.** Programma pieņem balsis, līdz ievadīts tukšs teksts, un izvada rezultātus
+71. **Balsošana.** Programma pieņem balsis, līdz ievadīts tukšs teksts, un izvada rezultātus
    dilstošā secībā ar procentiem.
-3. ★ **Vārdu biežums.** Programma sadala doto teikumu vārdos un izvada, cik reižu katrs vārds
+72. ★ **Vārdu biežums.** Programma sadala doto teikumu vārdos un izvada, cik reižu katrs vārds
    parādās, izlaižot vārdus, kas īsāki par trim burtiem.
 
-**Mājasdarbs:** pabeigt 1. uzdevumu
+**Mājasdarbs:** pabeigt 70. uzdevumu
 
 ## 10-060 · Saraksts vai vārdnīca?
 `jaukta`
@@ -386,10 +387,10 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 5' — īkšķa likums: ja jāmeklē pēc nosaukuma — vārdnīca; ja svarīga secība — saraksts
 
 **Uzdevumi**
-1. Burtnīcā: katram no sešiem uzdevumiem pieraksti izvēlēto struktūru un vienu teikumu
+73. Burtnīcā: katram no sešiem uzdevumiem pieraksti izvēlēto struktūru un vienu teikumu
    pamatojuma.
-2. Burtnīcā: uzraksti, kā izskatītos dati abos veidos vienam un tam pašam uzdevumam.
-3. ★ Atrodi uzdevumu, kuram vajag abus — sarakstu vārdnīcas iekšā vai otrādi — un pieraksti
+74. Burtnīcā: uzraksti, kā izskatītos dati abos veidos vienam un tam pašam uzdevumam.
+75. ★ Atrodi uzdevumu, kuram vajag abus — sarakstu vārdnīcas iekšā vai otrādi — un pieraksti
    tā struktūru.
 
 **Mājasdarbs:** —
@@ -407,11 +408,11 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 - 10' — pārbaudām kopā uz tāfeles
 
 **Uzdevumi**
-1. Burtnīcā: uzraksti programmu, kas atrod saraksta vidējo vērtību un saskaita, cik elementu
+76. Burtnīcā: uzraksti programmu, kas atrod saraksta vidējo vērtību un saskaita, cik elementu
    ir virs tās.
-2. Burtnīcā: uzraksti programmu, kas saskaita burtu biežumu vārdā.
-3. Burtnīcā: dots kods ar sagriešanu — pieraksti, ko tas izvadīs.
-4. ★ Burtnīcā: uzraksti programmu, kas apvieno divus sakārtotus sarakstus vienā sakārtotā.
+77. Burtnīcā: uzraksti programmu, kas saskaita burtu biežumu vārdā.
+78. Burtnīcā: dots kods ar sagriešanu — pieraksti, ko tas izvadīs.
+79. ★ Burtnīcā: uzraksti programmu, kas apvieno divus sakārtotus sarakstus vienā sakārtotā.
 
 **Mājasdarbs:** gatavoties SV4
 
@@ -435,7 +436,7 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 
 - **Indeksi sākas ar 0.** Tas skan triviāli, bet `s[len(s)]` kļūda atkārtosies visu bloku.
   Vērts uz tāfeles uzzīmēt sarakstu ar indeksiem virs katra elementa un atstāt to redzamu.
-- **Elementu izņemšana ciklā.** 10-046 5. uzdevums ir apzināti lamatas: ja izņem elementus
+- **Elementu izņemšana ciklā.** 10-046 10. uzdevums ir apzināti lamatas: ja izņem elementus
   no saraksta, pa kuru iet ar ciklu, daļa tiek izlaista. Ļauj klasei uzskriet uz tā un tad
   parādi risinājumu — jaunu sarakstu veidot ir drošāk nekā veco lāpīt.
 - **Vārdnīca ir atbilde uz “kā atrast pēc nosaukuma”.** Ja skolēns meklē sarakstā ar ciklu

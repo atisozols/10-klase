@@ -5,10 +5,11 @@
 **Bloka mērķis:** apstrādāt tekstu ar simbolu virkņu metodēm un lasīt, pārbaudīt un rakstīt
 strukturētas datnes (CSV).
 
-**Kods:** [`kods/virknes.py`](kods/virknes.py) · **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
+**Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
+**Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
 **Noslēgums:** SV5 — papīra darbs (10-078)
 
-<!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 05-virknes-un-datnes/README.md -->
+<!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 05-virknes-un-datnes/README.md && python3 bin/darbafails.py 05-virknes-un-datnes -->
 
 | Nr. | Tēma | Sasniedzamais rezultāts |
 | --- | --- | --- |
@@ -34,7 +35,7 @@ strukturētas datnes (CSV).
 ---
 
 ## 10-063 · Simbolu virkne
-`prakse` · `kods/virknes.py` §1
+`prakse` · `teorija.py` §1
 
 **Tēma:** Simbolu virkne. Indeksēšana un garums.
 **SR:** Piekļūst virknes simboliem pēc indeksa un nosaka virknes garumu.
@@ -56,7 +57,7 @@ strukturētas datnes (CSV).
 **Mājasdarbs:** 4. uzdevums
 
 ## 10-064 · Sagriešana
-`prakse` · `kods/virknes.py` §2
+`prakse` · `teorija.py` §2
 
 **Tēma:** Virknes sagriešana. Apakšvirknes iegūšana.
 **SR:** Iegūst virknes daļu ar sagriešanu.
@@ -69,16 +70,16 @@ strukturētas datnes (CSV).
 - 5' — kā pārbaudīt, vai vārds ir palindroms vienā rindā
 
 **Uzdevumi**
-1. Dots `s = "DatuStrukturas"`. Izvadi pirmos 4 simbolus, pēdējos 5 un katru otro.
-2. Izvadi virkni apgrieztā secībā.
-3. Programma prasa vārdu un izvada to bez pirmā un pēdējā burta.
-4. Programma prasa e-pastu un izvada to, kas ir pirms `@`.
-5. ★ Programma pārbauda, vai ievadītais vārds ir palindroms.
+6. Dots `s = "DatuStrukturas"`. Izvadi pirmos 4 simbolus, pēdējos 5 un katru otro.
+7. Izvadi virkni apgrieztā secībā.
+8. Programma prasa vārdu un izvada to bez pirmā un pēdējā burta.
+9. Programma prasa e-pastu un izvada to, kas ir pirms `@`.
+10. ★ Programma pārbauda, vai ievadītais vārds ir palindroms.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 8. uzdevums
 
 ## 10-065 · Virkņu metodes
-`prakse` · `kods/virknes.py` §3
+`prakse` · `teorija.py` §3
 
 **Tēma:** Simbolu virkņu metodes: reģistrs, atstarpju noņemšana, aizvietošana.
 **SR:** Lieto virkņu metodes teksta sakārtošanai.
@@ -91,17 +92,17 @@ strukturētas datnes (CSV).
 - 5' — metodes atgriež jaunu virkni, veco nemaina
 
 **Uzdevumi**
-1. Programma prasa vārdu un izvada to ar lielajiem un ar mazajiem burtiem.
-2. Programma prasa lietotājvārdu, noņem liekās atstarpes un pārvērš mazajos burtos.
-3. Programma prasa teikumu un aizvieto visus vārda `slikti` gadījumus ar `labi`.
-4. Programma prasa vārdu un izvada to ar pirmo lielo burtu, pārējiem mazajiem.
-5. ★ Programma pārbauda, vai divi ievadītie vārdi ir vienādi, neņemot vērā burtu reģistru
+11. Programma prasa vārdu un izvada to ar lielajiem un ar mazajiem burtiem.
+12. Programma prasa lietotājvārdu, noņem liekās atstarpes un pārvērš mazajos burtos.
+13. Programma prasa teikumu un aizvieto visus vārda `slikti` gadījumus ar `labi`.
+14. Programma prasa vārdu un izvada to ar pirmo lielo burtu, pārējiem mazajiem.
+15. ★ Programma pārbauda, vai divi ievadītie vārdi ir vienādi, neņemot vērā burtu reģistru
    un liekās atstarpes.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 12. uzdevums
 
 ## 10-066 · Meklēšana virknē
-`prakse` · `kods/virknes.py` §4
+`prakse` · `teorija.py` §4
 
 **Tēma:** Apakšvirknes meklēšana un skaitīšana.
 **SR:** Pārbauda, vai virknē ir dotā apakšvirkne, un atrod tās pozīciju.
@@ -114,13 +115,13 @@ strukturētas datnes (CSV).
 - 5' — ar ko `find` atšķiras no `index`
 
 **Uzdevumi**
-1. Programma prasa teikumu un pārbauda, vai tajā ir vārds `Python`.
-2. Programma saskaita, cik reižu teikumā parādās burts `a`.
-3. Programma prasa e-pastu un pārbauda, vai tajā ir `@` un punkts.
-4. Programma prasa datnes nosaukumu un pasaka, vai tas beidzas ar `.csv`.
-5. ★ Programma saskaita, cik teikumā ir patskaņu un cik līdzskaņu.
+16. Programma prasa teikumu un pārbauda, vai tajā ir vārds `Python`.
+17. Programma saskaita, cik reižu teikumā parādās burts `a`.
+18. Programma prasa e-pastu un pārbauda, vai tajā ir `@` un punkts.
+19. Programma prasa datnes nosaukumu un pasaka, vai tas beidzas ar `.csv`.
+20. ★ Programma saskaita, cik teikumā ir patskaņu un cik līdzskaņu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 18. uzdevums
 
 ## 10-067 · Praktikums: virknes
 `prakse` · FV9 (dators)
@@ -135,18 +136,18 @@ strukturētas datnes (CSV).
 - 15' — **FV9** pie datora
 
 **Uzdevumi**
-1. **Paroles pārbaude.** Programma pārbauda, vai parole ir vismaz 8 simbolus gara, satur
+21. **Paroles pārbaude.** Programma pārbauda, vai parole ir vismaz 8 simbolus gara, satur
    vismaz vienu ciparu un vismaz vienu lielo burtu. Katrai neizpildītai prasībai izvada
    atsevišķu paziņojumu.
-2. **Vārda formatēšana.** Programma prasa pilnu vārdu ar liekām atstarpēm un dažādiem
+22. **Vārda formatēšana.** Programma prasa pilnu vārdu ar liekām atstarpēm un dažādiem
    burtiem un izvada to sakārtotu: `anna   KALNIŅA ` → `Anna Kalniņa`.
-3. ★ **Iniciāļi.** Programma prasa pilnu vārdu un izvada iniciāļus: `Anna Marija Kalniņa`
+23. ★ **Iniciāļi.** Programma prasa pilnu vārdu un izvada iniciāļus: `Anna Marija Kalniņa`
    → `A. M. K.`
 
-**Mājasdarbs:** pabeigt 1. uzdevumu
+**Mājasdarbs:** pabeigt 21. uzdevumu
 
 ## 10-068 · split un join
-`prakse` · `kods/virknes.py` §5
+`prakse` · `teorija.py` §5
 
 **Tēma:** Virknes sadalīšana un savienošana.
 **SR:** Sadala virkni sarakstā ar `split()` un savieno sarakstu virknē ar `join()`.
@@ -159,16 +160,16 @@ strukturētas datnes (CSV).
 - 5' — kāpēc pēc `split` elementi joprojām ir teksts
 
 **Uzdevumi**
-1. Programma prasa teikumu un izvada, cik tajā ir vārdu.
-2. Programma prasa teikumu un izvada katru vārdu jaunā rindā.
-3. Dots `"12,4,23,9,31"`. Izveido skaitļu sarakstu un aprēķini summu.
-4. Programma prasa vārdus, atdalītus ar komatu, un izvada tos, savienotus ar ` — `.
-5. ★ Programma prasa teikumu un izvada to ar vārdiem pretējā secībā.
+24. Programma prasa teikumu un izvada, cik tajā ir vārdu.
+25. Programma prasa teikumu un izvada katru vārdu jaunā rindā.
+26. Dots `"12,4,23,9,31"`. Izveido skaitļu sarakstu un aprēķini summu.
+27. Programma prasa vārdus, atdalītus ar komatu, un izvada tos, savienotus ar ` — `.
+28. ★ Programma prasa teikumu un izvada to ar vārdiem pretējā secībā.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 26. uzdevums
 
 ## 10-069 · Cikls pa virkni
-`prakse` · `kods/virknes.py` §6
+`prakse` · `teorija.py` §6
 
 **Tēma:** Virknes apstaigāšana ar ciklu. Simbolu apstrāde.
 **SR:** Apstaigā virkni ar ciklu un apstrādā katru simbolu.
@@ -181,16 +182,16 @@ strukturētas datnes (CSV).
 - 5' — burtu biežums ar vārdnīcu — sasaiste ar 04. bloku
 
 **Uzdevumi**
-1. Izvadi katru virknes simbolu ar tā indeksu.
-2. Saskaiti, cik virknē ir ciparu.
-3. Izveido jaunu virkni bez patskaņiem.
-4. Saskaiti burtu biežumu ar vārdnīcu un izvadi rezultātu.
-5. ★ Programma šifrē tekstu, katru burtu aizvietojot ar nākamo alfabētā.
+29. Izvadi katru virknes simbolu ar tā indeksu.
+30. Saskaiti, cik virknē ir ciparu.
+31. Izveido jaunu virkni bez patskaņiem.
+32. Saskaiti burtu biežumu ar vārdnīcu un izvadi rezultātu.
+33. ★ Programma šifrē tekstu, katru burtu aizvietojot ar nākamo alfabētā.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 31. uzdevums
 
 ## 10-070 · Formatēta izvade
-`prakse` · `kods/virknes.py` §7
+`prakse` · `teorija.py` §7
 
 **Tēma:** Virknes veidošana un formatēta izvade.
 **SR:** Veido formatētu izvadi ar f-virknēm, izlīdzinot kolonnas.
@@ -203,16 +204,16 @@ strukturētas datnes (CSV).
 - 5' — informācijas dizains: kāpēc izlīdzināšana nav skaistuma jautājums
 
 **Uzdevumi**
-1. Izvadi trīs preču nosaukumus un cenas izlīdzinātās kolonnās.
-2. Izvadi reizināšanas tabulu ar vienādi platām kolonnām.
-3. Izvadi atzīmju sarakstu ar procentiem, noapaļotiem līdz vienam ciparam.
-4. Uzraksti funkciju `izvadi_rindu(nosaukums, vertiba)`, kas izvada izlīdzinātu rindu.
-5. ★ Izvadi datu tabulu ar galveni un atdalītājsvītru, kuras garums pielāgojas kolonnu platumam.
+34. Izvadi trīs preču nosaukumus un cenas izlīdzinātās kolonnās.
+35. Izvadi reizināšanas tabulu ar vienādi platām kolonnām.
+36. Izvadi atzīmju sarakstu ar procentiem, noapaļotiem līdz vienam ciparam.
+37. Uzraksti funkciju `izvadi_rindu(nosaukums, vertiba)`, kas izvada izlīdzinātu rindu.
+38. ★ Izvadi datu tabulu ar galveni un atdalītājsvītru, kuras garums pielāgojas kolonnu platumam.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 36. uzdevums
 
 ## 10-071 · Datnes lasīšana
-`prakse` · `kods/virknes.py` §8
+`prakse` · `teorija.py` §8
 
 **Tēma:** Teksta datnes lasīšana.
 **SR:** Atver datni, nolasa tās saturu un aizver to.
@@ -225,16 +226,16 @@ strukturētas datnes (CSV).
 - 5' — kāpēc `with` ir labāk nekā `open` un `close`
 
 **Uzdevumi**
-1. Izveido datni `dati.txt` ar piecām rindām un nolasi to, izvadot saturu.
-2. Nolasi datni un izvadi katru rindu ar kārtas numuru.
-3. Saskaiti, cik rindu ir datnē.
-4. Izvadi tikai tās rindas, kas garākas par 20 simboliem.
-5. ★ Nolasi datni un izvadi tās garāko rindu.
+39. Izveido datni `dati.txt` ar piecām rindām un nolasi to, izvadot saturu.
+40. Nolasi datni un izvadi katru rindu ar kārtas numuru.
+41. Saskaiti, cik rindu ir datnē.
+42. Izvadi tikai tās rindas, kas garākas par 20 simboliem.
+43. ★ Nolasi datni un izvadi tās garāko rindu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 41. uzdevums
 
 ## 10-072 · Datnes rakstīšana
-`prakse` · `kods/virknes.py` §9
+`prakse` · `teorija.py` §9
 
 **Tēma:** Datnes rakstīšana un papildināšana.
 **SR:** Ieraksta datus datnē un papildina esošu datni.
@@ -247,16 +248,16 @@ strukturētas datnes (CSV).
 - 5' — kāpēc vienmēr jāraksta `encoding="utf-8"`
 
 **Uzdevumi**
-1. Uzraksti programmu, kas izveido datni un ieraksta tajā trīs rindas.
-2. Programma prasa vārdus, līdz ievadīts tukšs teksts, un saglabā tos datnē.
-3. Programma papildina esošu datni ar vienu jaunu rindu, nedzēšot iepriekšējās.
-4. Programma nolasa datni, pievieno rindu numurus un ieraksta rezultātu jaunā datnē.
-5. ★ Programma nolasa datni, sakārto rindas alfabētiski un pārraksta datni.
+44. Uzraksti programmu, kas izveido datni un ieraksta tajā trīs rindas.
+45. Programma prasa vārdus, līdz ievadīts tukšs teksts, un saglabā tos datnē.
+46. Programma papildina esošu datni ar vienu jaunu rindu, nedzēšot iepriekšējās.
+47. Programma nolasa datni, pievieno rindu numurus un ieraksta rezultātu jaunā datnē.
+48. ★ Programma nolasa datni, sakārto rindas alfabētiski un pārraksta datni.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 46. uzdevums
 
 ## 10-073 · CSV datnes lasīšana
-`prakse` · `kods/virknes.py` §10
+`prakse` · `teorija.py` §10
 
 **Tēma:** Strukturētas datnes. CSV formāts.
 **SR:** Nolasa CSV datni un pārveido tās saturu sarakstā vai vārdnīcā.
@@ -269,13 +270,13 @@ strukturētas datnes (CSV).
 - 5' — kas notiek, ja datos pašos ir komats
 
 **Uzdevumi**
-1. Nolasi `skoleni.csv` un izvadi katra skolēna vārdu.
-2. Aprēķini vidējo atzīmi no CSV datnes.
-3. Izvadi tikai tos ierakstus, kuru atzīme ir virs vidējās.
-4. Pārveido CSV datni vārdnīcu sarakstā un izvadi vienu ierakstu.
-5. ★ Nolasi divas CSV datnes un izvadi apvienotu sarakstu.
+49. Nolasi `skoleni.csv` un izvadi katra skolēna vārdu.
+50. Aprēķini vidējo atzīmi no CSV datnes.
+51. Izvadi tikai tos ierakstus, kuru atzīme ir virs vidējās.
+52. Pārveido CSV datni vārdnīcu sarakstā un izvadi vienu ierakstu.
+53. ★ Nolasi divas CSV datnes un izvadi apvienotu sarakstu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 51. uzdevums
 
 ## 10-074 · CSV datnes rakstīšana
 `prakse`
@@ -291,12 +292,12 @@ strukturētas datnes (CSV).
 - 5' — atveram rezultātu izklājlapā un uzzīmējam diagrammu
 
 **Uzdevumi**
-1. Programma prasa trīs skolēnu vārdus un atzīmes un saglabā tos CSV datnē ar galveni.
-2. Programma nolasa CSV, aprēķina katram procentus un saglabā jaunā CSV datnē.
-3. Atver izveidoto datni izklājlapā un izveido diagrammu.
-4. ★ Programma apvieno divas CSV datnes vienā, saglabājot tikai vienu galvenes rindu.
+54. Programma prasa trīs skolēnu vārdus un atzīmes un saglabā tos CSV datnē ar galveni.
+55. Programma nolasa CSV, aprēķina katram procentus un saglabā jaunā CSV datnē.
+56. Atver izveidoto datni izklājlapā un izveido diagrammu.
+57. ★ Programma apvieno divas CSV datnes vienā, saglabājot tikai vienu galvenes rindu.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 55. uzdevums
 
 ## 10-075 · Datu validācija un trūkstoši dati
 `jaukta` · FV10 (papīrs)
@@ -311,13 +312,13 @@ strukturētas datnes (CSV).
 - 15' — uzdevumi
 
 **Uzdevumi**
-1. Nolasi CSV datni, kurā daļai ierakstu trūkst atzīmes, un izvadi, cik ierakstu ir nepilnīgi.
-2. Aprēķini vidējo atzīmi, izlaižot ierakstus bez atzīmes.
-3. Uzraksti funkciju `ir_derigs_pasta_indekss(teksts)`, kas pārbauda, vai teksts sastāv no
+58. Nolasi CSV datni, kurā daļai ierakstu trūkst atzīmes, un izvadi, cik ierakstu ir nepilnīgi.
+59. Aprēķini vidējo atzīmi, izlaižot ierakstus bez atzīmes.
+60. Uzraksti funkciju `ir_derigs_pasta_indekss(teksts)`, kas pārbauda, vai teksts sastāv no
    `LV-` un četriem cipariem.
-4. ★ Uzraksti funkciju, kas pārbauda visu CSV datni un atgriež nederīgo rindu numurus.
+61. ★ Uzraksti funkciju, kas pārbauda visu CSV datni un atgriež nederīgo rindu numurus.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 60. uzdevums
 
 ## 10-076 · Praktikums: datu apstrāde no datnes
 `prakse`
@@ -332,10 +333,10 @@ strukturētas datnes (CSV).
 - 5' — kam sanāca, kam nesanāca, un kur bija problēma
 
 **Uzdevumi**
-1. **Laikapstākļu atskaite.** Dota CSV datne ar 30 dienu temperatūrām. Programma izvada
+62. **Laikapstākļu atskaite.** Dota CSV datne ar 30 dienu temperatūrām. Programma izvada
    vidējo, augstāko un zemāko temperatūru, cik dienās bija zem nulles, un saglabā
    kopsavilkumu jaunā datnē.
-2. ★ Papildini programmu tā, lai tā izvada arī garāko nepārtraukto sala dienu virkni.
+63. ★ Papildini programmu tā, lai tā izvada arī garāko nepārtraukto sala dienu virkni.
 
 **Mājasdarbs:** pabeigt
 
@@ -352,10 +353,10 @@ strukturētas datnes (CSV).
 - 10' — pārbaudām kopā uz tāfeles
 
 **Uzdevumi**
-1. Burtnīcā: dots kods ar sagriešanu un `split` — pieraksti izvadi.
-2. Burtnīcā: uzraksti programmu, kas saskaita vārdu skaitu teikumā, neizmantojot `split`.
-3. Burtnīcā: uzraksti programmu, kas nolasa datni un izvada rindu skaitu.
-4. ★ Burtnīcā: uzraksti funkciju, kas pārbauda, vai teksts satur tikai ciparus, neizmantojot
+64. Burtnīcā: dots kods ar sagriešanu un `split` — pieraksti izvadi.
+65. Burtnīcā: uzraksti programmu, kas saskaita vārdu skaitu teikumā, neizmantojot `split`.
+66. Burtnīcā: uzraksti programmu, kas nolasa datni un izvada rindu skaitu.
+67. ★ Burtnīcā: uzraksti funkciju, kas pārbauda, vai teksts satur tikai ciparus, neizmantojot
    `isdigit()`.
 
 **Mājasdarbs:** gatavoties SV5

@@ -61,7 +61,9 @@ teksts = "DatuStrukturas"
 # print(ievade.strip())              # "anna KALNINA"
 # print(ievade.strip().lower())      # "anna kalnina"
 # print(ievade.strip().title())      # "Anna Kalnina"
-# print(ievade)                      # nemainījās!
+#
+# Pirms palaid: kas, tavuprāt, parādīsies šeit?
+# print(ievade)                      # ?
 
 # Salīdzinot lietotāja ievadi, gandrīz vienmēr vajag abus:
 # if ievade.strip().lower() == "ja":

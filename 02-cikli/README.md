@@ -5,10 +5,11 @@
 **Bloka mērķis:** izvēlēties un uzrakstīt uzdevumam atbilstošu ciklu, pierakstīt algoritmu
 blokshēmā vai pseidokodā un realizēt to kodā.
 
-**Kods:** [`kods/cikli.py`](kods/cikli.py) · **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
+**Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
+**Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
 **Noslēgums:** pārbaudes darbs 10-028
 
-<!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 02-cikli/README.md -->
+<!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 02-cikli/README.md && python3 bin/darbafails.py 02-cikli -->
 
 | Nr. | Tēma | Sasniedzamais rezultāts |
 | --- | --- | --- |
@@ -32,7 +33,7 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 ---
 
 ## 10-015 · Kāpēc vajadzīgi cikli
-`prakse` · `kods/cikli.py` §1
+`prakse` · `teorija.py` §1
 
 **Tēma:** Cikla jēdziens. Cikls `for` un funkcija `range()`.
 **SR:** Uzraksta `for` ciklu, kas atkārto darbību noteiktu reižu skaitu.
@@ -55,7 +56,7 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-016 · range() ar robežām un soli
-`prakse` · `kods/cikli.py` §2
+`prakse` · `teorija.py` §2
 
 **Tēma:** Funkcijas `range()` parametri: sākums, beigas, solis.
 **SR:** Izmanto `range()` ar norādītām robežām un soli, lai iegūtu vajadzīgo skaitļu virkni.
@@ -68,18 +69,18 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — biežākā kļūda: robeža par vienu par daudz vai par maz
 
 **Uzdevumi**
-1. Izvadi skaitļus no 10 līdz 20 ieskaitot.
-2. Izvadi skaitļus no 20 līdz 1 dilstošā secībā.
-3. Izvadi katru trešo skaitli no 0 līdz 30.
-4. Izvadi reizināšanas tabulu skaitlim 7 formātā `7 x 3 = 21`.
-5. Programma prasa skaitli `n` un izvada visus skaitļus no 1 līdz `n`.
-6. ★ Programma prasa divus skaitļus un izvada visus starp tiem — neatkarīgi no tā, kurš
+6. Izvadi skaitļus no 10 līdz 20 ieskaitot.
+7. Izvadi skaitļus no 20 līdz 1 dilstošā secībā.
+8. Izvadi katru trešo skaitli no 0 līdz 30.
+9. Izvadi reizināšanas tabulu skaitlim 7 formātā `7 x 3 = 21`.
+10. Programma prasa skaitli `n` un izvada visus skaitļus no 1 līdz `n`.
+11. ★ Programma prasa divus skaitļus un izvada visus starp tiem — neatkarīgi no tā, kurš
    ievadīts pirmais.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 9. uzdevums
 
 ## 10-017 · Uzkrājējs: summa, reizinājums, skaitītājs
-`prakse` · `kods/cikli.py` §3
+`prakse` · `teorija.py` §3
 
 **Tēma:** Uzkrājēja mainīgais. Summas, reizinājuma un skaita aprēķināšana ciklā.
 **SR:** Lieto uzkrājēja mainīgo, lai ciklā aprēķinātu summu, reizinājumu vai elementu skaitu.
@@ -92,14 +93,14 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — kas notiek, ja uzkrājēju inicializē cikla iekšpusē
 
 **Uzdevumi**
-1. Aprēķini un izvadi skaitļu summu no 1 līdz 100.
-2. Programma prasa `n` un izvada `n` faktoriālu (visu skaitļu reizinājumu no 1 līdz `n`).
-3. Programma prasa 5 skaitļus pēc kārtas un izvada to summu un vidējo aritmētisko.
-4. Programma prasa skaitli un saskaita, cik tajā ir ciparu.
-5. ★ Programma prasa skaitli un izvada tā ciparu summu (izmantojot `%` un `//` ciklā).
-6. ★ Aprēķini summu `1/1 + 1/2 + 1/3 + … + 1/n` un izvadi ar četriem cipariem aiz komata.
+12. Aprēķini un izvadi skaitļu summu no 1 līdz 100.
+13. Programma prasa `n` un izvada `n` faktoriālu (visu skaitļu reizinājumu no 1 līdz `n`).
+14. Programma prasa 5 skaitļus pēc kārtas un izvada to summu un vidējo aritmētisko.
+15. Programma prasa skaitli un saskaita, cik tajā ir ciparu.
+16. ★ Programma prasa skaitli un izvada tā ciparu summu (izmantojot `%` un `//` ciklā).
+17. ★ Aprēķini summu `1/1 + 1/2 + 1/3 + … + 1/n` un izvadi ar četriem cipariem aiz komata.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 14. uzdevums
 
 ## 10-018 · Praktikums: aprēķini ar for ciklu
 `prakse` · FV3 (papīrs)
@@ -114,17 +115,17 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 20' — patstāvīgs darbs, skolotājs konsultē individuāli
 
 **Uzdevumi**
-1. **Krājkonts.** Sākumā kontā ir 500 EUR, katru gadu pieaug par 3 %. Izvadi atlikumu pēc
+18. **Krājkonts.** Sākumā kontā ir 500 EUR, katru gadu pieaug par 3 %. Izvadi atlikumu pēc
    katra gada 10 gadu garumā, ar diviem cipariem aiz komata.
-2. **Temperatūru vidējais.** Programma prasa 7 dienu temperatūras un izvada vidējo, kā arī
+19. **Temperatūru vidējais.** Programma prasa 7 dienu temperatūras un izvada vidējo, kā arī
    cik dienās bija virs vidējā.
-3. ★ **Procentu tabula.** Izvadi tabulu, kas rāda, cik gadu vajag, lai 1000 EUR dubultotos
+20. ★ **Procentu tabula.** Izvadi tabulu, kas rāda, cik gadu vajag, lai 1000 EUR dubultotos
    pie 1 %, 3 % un 5 % likmes.
 
-**Mājasdarbs:** pabeigt 2. uzdevumu
+**Mājasdarbs:** pabeigt 19. uzdevumu
 
 ## 10-019 · while cikls
-`prakse` · `kods/cikli.py` §4
+`prakse` · `teorija.py` §4
 
 **Tēma:** Cikls `while`. Cikla nosacījums un tā pārbaude.
 **SR:** Uzraksta `while` ciklu un pamato, kāpēc konkrētam uzdevumam tas ir piemērotāks par `for`.
@@ -137,18 +138,18 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — kā apturēt programmu, kas iestrēgusi (Ctrl+C)
 
 **Uzdevumi**
-1. Izvadi skaitļus no 1 līdz 10, izmantojot `while`.
-2. Programma sāk ar skaitli 100 un katrā solī dala to uz pusēm, līdz rezultāts ir mazāks
+21. Izvadi skaitļus no 1 līdz 10, izmantojot `while`.
+22. Programma sāk ar skaitli 100 un katrā solī dala to uz pusēm, līdz rezultāts ir mazāks
    par 1. Izvadi katru soli.
-3. Programma prasa skaitli un izvada, cik reizes to var izdalīt ar 2 bez atlikuma.
-4. Programma skaita no 1 uz augšu, līdz summa pārsniedz 1000, un izvada, pie kura skaitļa
+23. Programma prasa skaitli un izvada, cik reizes to var izdalīt ar 2 bez atlikuma.
+24. Programma skaita no 1 uz augšu, līdz summa pārsniedz 1000, un izvada, pie kura skaitļa
    tas notika.
-5. ★ Programma prasa skaitli un pārbauda, vai tas ir pirmskaitlis.
+25. ★ Programma prasa skaitli un pārbauda, vai tas ir pirmskaitlis.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 23. uzdevums
 
 ## 10-020 · while ar lietotāja ievadi
-`prakse` · `kods/cikli.py` §5
+`prakse` · `teorija.py` §5
 
 **Tēma:** Cikls ar lietotāja ievadi. Ievades atkārtošana līdz derīgai vērtībai.
 **SR:** Uzraksta ciklu, kas atkārto ievades pieprasījumu, līdz lietotājs ievada derīgus datus.
@@ -161,17 +162,17 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — laba kļūdas ziņa lietotājam
 
 **Uzdevumi**
-1. Programma prasa skaitli no 1 līdz 10 un atkārto pieprasījumu, līdz ievade ir derīga.
-2. Programma prasa paroli, līdz tā ir pareiza, un skaita mēģinājumus.
-3. Programma pieņem skaitļus, līdz lietotājs ievada 0, un tad izvada to summu.
-4. Programma prasa vārdus, līdz ievadīts tukšs teksts, un izvada, cik vārdu ievadīti.
-5. ★ Mini spēle: programma izdomā skaitli no 1 līdz 100 (`random`), lietotājs min, programma
+26. Programma prasa skaitli no 1 līdz 10 un atkārto pieprasījumu, līdz ievade ir derīga.
+27. Programma prasa paroli, līdz tā ir pareiza, un skaita mēģinājumus.
+28. Programma pieņem skaitļus, līdz lietotājs ievada 0, un tad izvada to summu.
+29. Programma prasa vārdus, līdz ievadīts tukšs teksts, un izvada, cik vārdu ievadīti.
+30. ★ Mini spēle: programma izdomā skaitli no 1 līdz 100 (`random`), lietotājs min, programma
    saka `par lielu` vai `par mazu` un beigās izvada mēģinājumu skaitu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 28. uzdevums
 
 ## 10-021 · break un continue
-`prakse` · `kods/cikli.py` §6
+`prakse` · `teorija.py` §6
 
 **Tēma:** Cikla pārtraukšana ar `break` un soļa izlaišana ar `continue`.
 **SR:** Lieto `break` un `continue`, lai vadītu cikla izpildi.
@@ -184,13 +185,13 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — vai to pašu var uzrakstīt bez `break`
 
 **Uzdevumi**
-1. Programma prasa 10 skaitļus, bet apstājas uzreiz, ja ievadīts negatīvs skaitlis.
-2. Izvadi skaitļus no 1 līdz 50, izlaižot visus, kas dalās ar 3.
-3. Programma meklē pirmo skaitli no 100 uz augšu, kas dalās gan ar 7, gan ar 11.
-4. Programma prasa skaitļus, līdz ievadīts `0`, un izvada lielāko no tiem.
-5. ★ Pārraksti 3. uzdevumu bez `break` un salīdzini, kurš variants ir saprotamāks.
+31. Programma prasa 10 skaitļus, bet apstājas uzreiz, ja ievadīts negatīvs skaitlis.
+32. Izvadi skaitļus no 1 līdz 50, izlaižot visus, kas dalās ar 3.
+33. Programma meklē pirmo skaitli no 100 uz augšu, kas dalās gan ar 7, gan ar 11.
+34. Programma prasa skaitļus, līdz ievadīts `0`, un izvada lielāko no tiem.
+35. ★ Pārraksti 33. uzdevumu bez `break` un salīdzini, kurš variants ir saprotamāks.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 32. uzdevums
 
 ## 10-022 · Ievades validācija ar ciklu
 `prakse`
@@ -206,18 +207,18 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — ko programma dara, ja lietotājs kļūdās desmit reizes pēc kārtas
 
 **Uzdevumi**
-1. Programma prasa vecumu un pieņem tikai skaitli no 1 līdz 120.
-2. Programma prasa mēneša numuru un pieņem tikai 1–12, katrā kļūdas gadījumā paskaidrojot,
+36. Programma prasa vecumu un pieņem tikai skaitli no 1 līdz 120.
+37. Programma prasa mēneša numuru un pieņem tikai 1–12, katrā kļūdas gadījumā paskaidrojot,
    kas nav kārtībā.
-3. Programma prasa atzīmi un pieņem tikai veselu skaitli no 1 līdz 10.
-4. Papildini 10-018 1. uzdevumu (krājkonts) ar ievades validāciju: procentu likmei jābūt
+38. Programma prasa atzīmi un pieņem tikai veselu skaitli no 1 līdz 10.
+39. Papildini 10-018 18. uzdevumu (krājkonts) ar ievades validāciju: procentu likmei jābūt
    no 0 līdz 20.
-5. ★ Programma prasa datumu formātā `DD.MM` un pārbauda, vai diena un mēnesis ir iespējami.
+40. ★ Programma prasa datumu formātā `DD.MM` un pārbauda, vai diena un mēnesis ir iespējami.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 38. uzdevums
 
 ## 10-023 · Ligzdoti cikli
-`prakse` · `kods/cikli.py` §7
+`prakse` · `teorija.py` §7
 
 **Tēma:** Ligzdoti cikli. Divdimensiju rakstu un tabulu izvade.
 **SR:** Uzraksta ligzdotu ciklu, kas izvada dotu rakstu vai tabulu.
@@ -230,14 +231,14 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — cik darbību veic programma ar diviem ligzdotiem cikliem līdz `n`?
 
 **Uzdevumi**
-1. Izvadi taisnstūri no zvaigznītēm 5 rindās un 8 kolonnās.
-2. Izvadi trijstūri, kur pirmajā rindā ir viena zvaigznīte, otrajā divas utt. līdz 7.
-3. Izvadi visu reizināšanas tabulu no 1 līdz 10 taisnā tabulā.
-4. Izvadi apgrieztu trijstūri (pirmajā rindā 7 zvaigznītes, pēdējā — viena).
-5. ★ Izvadi Paskāla trijstūra pirmās 6 rindas.
-6. ★ Izvadi kvadrātu, kas iekšpusē ir tukšs — tikai maliņas no zvaigznītēm.
+41. Izvadi taisnstūri no zvaigznītēm 5 rindās un 8 kolonnās.
+42. Izvadi trijstūri, kur pirmajā rindā ir viena zvaigznīte, otrajā divas utt. līdz 7.
+43. Izvadi visu reizināšanas tabulu no 1 līdz 10 taisnā tabulā.
+44. Izvadi apgrieztu trijstūri (pirmajā rindā 7 zvaigznītes, pēdējā — viena).
+45. ★ Izvadi Paskāla trijstūra pirmās 6 rindas.
+46. ★ Izvadi kvadrātu, kas iekšpusē ir tukšs — tikai maliņas no zvaigznītēm.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 42. uzdevums
 
 ## 10-024 · Blokshēmas un pseidokods
 `jaukta`
@@ -253,17 +254,17 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — kāpēc programmētāji zīmē, pirms raksta
 
 **Uzdevumi**
-1. Uzzīmē blokshēmu algoritmam, kas nosaka lielāko no trim skaitļiem.
-2. Pieraksti pseidokodā algoritmu, kas saskaita, cik sarakstā ir pāra skaitļu.
-3. Dota blokshēma (uz tāfeles). Uzraksti tai atbilstošu programmu.
-4. Savai 10-020 5. uzdevuma spēlei uzzīmē blokshēmu.
-5. ★ Uzzīmē blokshēmu algoritmam, kas pārbauda, vai skaitlis ir pirmskaitlis, un pieraksti,
+47. Uzzīmē blokshēmu algoritmam, kas nosaka lielāko no trim skaitļiem.
+48. Pieraksti pseidokodā algoritmu, kas saskaita, cik sarakstā ir pāra skaitļu.
+49. Dota blokshēma (uz tāfeles). Uzraksti tai atbilstošu programmu.
+50. Savai 10-020 30. uzdevuma spēlei uzzīmē blokshēmu.
+51. ★ Uzzīmē blokshēmu algoritmam, kas pārbauda, vai skaitlis ir pirmskaitlis, un pieraksti,
    kurā vietā tajā var pārtraukt meklēšanu ātrāk.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 48. uzdevums
 
 ## 10-025 · Klasiskie cikla algoritmi
-`prakse` · `kods/cikli.py` §8
+`prakse` · `teorija.py` §8
 
 **Tēma:** Minimuma, maksimuma un skaita meklēšana ciklā.
 **SR:** Realizē pamatalgoritmus — atrod lielāko, mazāko un saskaita elementus pēc pazīmes.
@@ -276,14 +277,14 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 5' — cik salīdzinājumu veic algoritms ar `n` skaitļiem?
 
 **Uzdevumi**
-1. Programma prasa 8 skaitļus un izvada lielāko.
-2. Programma prasa 8 skaitļus un izvada mazāko un tā kārtas numuru.
-3. Programma prasa 10 atzīmes un saskaita, cik ir zemākas par 4.
-4. Programma prasa skaitļus, līdz ievadīts 0, un izvada lielāko, mazāko un vidējo.
-5. ★ Programma atrod lielāko un otro lielāko skaitli **vienā** ciklā.
-6. ★ Fibonači virkne: izvadi pirmos 15 locekļus.
+52. Programma prasa 8 skaitļus un izvada lielāko.
+53. Programma prasa 8 skaitļus un izvada mazāko un tā kārtas numuru.
+54. Programma prasa 10 atzīmes un saskaita, cik ir zemākas par 4.
+55. Programma prasa skaitļus, līdz ievadīts 0, un izvada lielāko, mazāko un vidējo.
+56. ★ Programma atrod lielāko un otro lielāko skaitli **vienā** ciklā.
+57. ★ Fibonači virkne: izvadi pirmos 15 locekļus.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 54. uzdevums
 
 ## 10-026 · Praktikums: algoritmi ar cikliem
 `prakse` · FV4 (dators)
@@ -298,13 +299,13 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 15' — **FV4** pie datora
 
 **Uzdevumi**
-1. **Skaitļa apgriešana.** Programma prasa skaitli un izvada to ar cipariem pretējā secībā
+58. **Skaitļa apgriešana.** Programma prasa skaitli un izvada to ar cipariem pretējā secībā
    (piemēram, 1234 -> 4321).
-2. **Palindroms.** Programma pārbauda, vai skaitlis lasās vienādi abos virzienos.
-3. ★ **Dalītāji.** Programma prasa skaitli un izvada visus tā dalītājus, kā arī pasaka,
+59. **Palindroms.** Programma pārbauda, vai skaitlis lasās vienādi abos virzienos.
+60. ★ **Dalītāji.** Programma prasa skaitli un izvada visus tā dalītājus, kā arī pasaka,
    vai skaitlis ir pilnīgs (dalītāju summa bez paša skaitļa ir vienāda ar to).
 
-**Mājasdarbs:** pabeigt 2. uzdevumu
+**Mājasdarbs:** pabeigt 59. uzdevumu
 
 ## 10-027 · Atkārtojums pirms pārbaudes darba
 `jaukta`
@@ -319,7 +320,7 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 - 10' — jautājumi, individuālas konsultācijas
 
 **Uzdevumi**
-1. Katrā programmā ir viena kļūda. Atrodi to, nepalaižot kodu:
+61. Katrā programmā ir viena kļūda. Atrodi to, nepalaižot kodu:
    ```python
    summa = 0
    for i in range(1, 10):
@@ -337,8 +338,8 @@ blokshēmā vai pseidokodā un realizēt to kodā.
            print("*")
        print()
    ```
-2. Pieraksti, ko izvadīs katra no trim programmām pēc izlabošanas.
-3. ★ Uzraksti programmu, kas izvada to pašu, ko dotā programma, bet ar `while` `for` vietā.
+62. Pieraksti, ko izvadīs katra no trim programmām pēc izlabošanas.
+63. ★ Uzraksti programmu, kas izvada to pašu, ko dotā programma, bet ar `while` `for` vietā.
 
 **Mājasdarbs:** atkārtot bloka jēdzienus
 

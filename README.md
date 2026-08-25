@@ -2,18 +2,21 @@
 
 Tukuma Raiņa Valsts ģimnāzija · 3 mācību stundas nedēļā
 
-Šajā repozitorijā ir **viss**, kas vajadzīgs kursam: katras stundas tēma, uzdevumi un
-stundā rakstītais kods. Ārpus GitHub nekas nav jāmeklē.
+Šajā repozitorijā ir **viss**, kas vajadzīgs kursam: katras stundas tēma, teorijas piemēri
+un darba fails ar uzdevumiem. Ārpus GitHub nekas nav jāmeklē.
 
 ## Kā strādāt
 
-1. Katrs **bloks** ir atsevišķs katalogs (`01-…`, `02-…`). Tajā ir:
-   - `README.md` — **viss par bloku**: katras stundas tēma, gaita un uzdevumi;
-   - `kods/` — stundā kopā rakstītais kods.
-2. Uzdevumi bez apzīmējuma ir jāprot visiem. Uzdevums ar **★** ir papilduzdevums tiem,
-   kas tiek galā ātrāk — tas neietekmē vērtējumu negatīvi.
-3. Stundas apzīmē ar numuru, piemēram **10-007** — 10. klases 7. stunda. Uzdevumus
-   norāda kā **10-007-3** — 7. stundas 3. uzdevums.
+1. Katrs **bloks** ir atsevišķs katalogs (`01-…`, `02-…`). Tajā ir trīs faili:
+   - `README.md` — ko mācāmies katrā stundā un kuri uzdevumi jārisina;
+   - `teorija.py` — piemēri un atgādne; to izmantojam stundā un tu vari tajā ieskatīties,
+     kad pildot uzdevumus kaut ko neatceries;
+   - `uzdevumi.py` — **tavs darba fails**. Tajā ir visi bloka uzdevumi ar vietu
+     risinājumam. Bloka beigās tas ir arī tavs pārskats par visu, ko esi izdarījis.
+2. Uzdevumi ir numurēti cauri visam blokam. Uzdevumi bez apzīmējuma ir jāprot visiem;
+   uzdevums ar **★** ir papilduzdevums tiem, kas tiek galā ātrāk — tas neietekmē
+   vērtējumu negatīvi.
+3. Stundas apzīmē ar numuru, piemēram **10-007** — 10. klases 7. stunda.
 4. Savu kodu glabā savā GitHub repozitorijā un komitē katrā stundā.
 
 ## Kursa saturs

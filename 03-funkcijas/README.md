@@ -5,10 +5,11 @@
 **Bloka mērķis:** sadalīt uzdevumu funkcijās un uzrakstīt programmu, kas atbilst dotai
 programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistēmā.
 
-**Kods:** [`kods/funkcijas.py`](kods/funkcijas.py) · **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
+**Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
+**Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
 **Noslēgums:** SV3 — programma pēc specifikācijas, dators, 80 min (10-043, 10-044)
 
-<!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 03-funkcijas/README.md -->
+<!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 03-funkcijas/README.md && python3 bin/darbafails.py 03-funkcijas -->
 
 | Nr. | Tēma | Sasniedzamais rezultāts |
 | --- | --- | --- |
@@ -34,7 +35,7 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 ---
 
 ## 10-029 · Kāpēc vajadzīgas funkcijas
-`prakse` · `kods/funkcijas.py` §1
+`prakse` · `teorija.py` §1
 
 **Tēma:** Funkcijas jēdziens. Funkcijas definēšana un izsaukšana.
 **SR:** Definē funkciju bez parametriem un izsauc to programmā.
@@ -58,7 +59,7 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 **Mājasdarbs:** 3. uzdevums
 
 ## 10-030 · Parametri
-`prakse` · `kods/funkcijas.py` §2
+`prakse` · `teorija.py` §2
 
 **Tēma:** Funkcijas parametri un argumenti.
 **SR:** Definē funkciju ar parametriem un padod tai vērtības izsaukuma brīdī.
@@ -71,18 +72,18 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — kāda atšķirība starp parametru un argumentu
 
 **Uzdevumi**
-1. Uzraksti funkciju `sasveicinies(vards)`, kas izvada `Sveiks, Anna!`.
-2. Uzraksti funkciju `atdalitajs(simbols, garums)`, kas izvada norādīto simbolu norādīto
+6. Uzraksti funkciju `sasveicinies(vards)`, kas izvada `Sveiks, Anna!`.
+7. Uzraksti funkciju `atdalitajs(simbols, garums)`, kas izvada norādīto simbolu norādīto
    reižu skaitu.
-3. Uzraksti funkciju `izvadi_cenu(prece, cena)`, kas izvada `Piens — 1.09 EUR`.
-4. Uzraksti funkciju `taisnsturis(augstums, platums)`, kas izvada taisnstūri no zvaigznītēm.
-5. ★ Uzraksti funkciju `atkartot(teksts, reizes)`, kas izvada tekstu tik reižu, bet katrā
+8. Uzraksti funkciju `izvadi_cenu(prece, cena)`, kas izvada `Piens — 1.09 EUR`.
+9. Uzraksti funkciju `taisnsturis(augstums, platums)`, kas izvada taisnstūri no zvaigznītēm.
+10. ★ Uzraksti funkciju `atkartot(teksts, reizes)`, kas izvada tekstu tik reižu, bet katrā
    rindā ar vienu atstarpi vairāk nekā iepriekšējā.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 8. uzdevums
 
 ## 10-031 · return un print nav viens un tas pats
-`prakse` · `kods/funkcijas.py` §3
+`prakse` · `teorija.py` §3
 
 **Tēma:** Atgriežamā vērtība. Atšķirība starp `return` un `print`.
 **SR:** Uzraksta funkciju, kas atgriež vērtību, un izmanto to aprēķinos.
@@ -95,19 +96,19 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — kad funkcijai jāizvada un kad jāatgriež
 
 **Uzdevumi**
-1. Uzraksti funkciju `summa(a, b)`, kas **atgriež** summu. Izvadi rezultātu ar `print`.
-2. Uzraksti funkciju `kvadrats(n)` un izmanto to, lai aprēķinātu `kvadrats(3) + kvadrats(4)`.
-3. Uzraksti funkciju `ir_para(n)`, kas atgriež `True` vai `False`, un izmanto to `if` iekšā.
-4. Uzraksti funkciju `celsija_uz_farenheitu(c)` un ar ciklu izvadi tabulu no −10 līdz 40.
-5. Kas notiek pēc `return`? Uzraksti funkciju, kurā pēc `return` ir vēl viens `print`, un
+11. Uzraksti funkciju `summa(a, b)`, kas **atgriež** summu. Izvadi rezultātu ar `print`.
+12. Uzraksti funkciju `kvadrats(n)` un izmanto to, lai aprēķinātu `kvadrats(3) + kvadrats(4)`.
+13. Uzraksti funkciju `ir_para(n)`, kas atgriež `True` vai `False`, un izmanto to `if` iekšā.
+14. Uzraksti funkciju `celsija_uz_farenheitu(c)` un ar ciklu izvadi tabulu no −10 līdz 40.
+15. Kas notiek pēc `return`? Uzraksti funkciju, kurā pēc `return` ir vēl viens `print`, un
    pārbaudi.
-6. ★ Uzraksti funkciju `lielakais(a, b, c)`, kas atgriež lielāko no trim skaitļiem,
+16. ★ Uzraksti funkciju `lielakais(a, b, c)`, kas atgriež lielāko no trim skaitļiem,
    neizmantojot `max()`.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 13. uzdevums
 
 ## 10-032 · Vairāki parametri un noklusējuma vērtības
-`prakse` · `kods/funkcijas.py` §4
+`prakse` · `teorija.py` §4
 
 **Tēma:** Vairāki parametri. Noklusējuma vērtības.
 **SR:** Lieto noklusējuma parametru vērtības un pamato, kad tās ir noderīgas.
@@ -120,13 +121,13 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — parametru secība un tās nozīme
 
 **Uzdevumi**
-1. Uzraksti `sasveicinies(vards, sveiciens="Sveiks")` un izsauc to abos veidos.
-2. Uzraksti `cena_ar_pvn(cena, likme=0.21)`, kas atgriež cenu ar PVN.
-3. Uzraksti `atkartot(teksts, reizes=3)`.
-4. Uzraksti `noapalot(skaitlis, cipari=2)`, kas atgriež noapaļotu vērtību.
-5. ★ Uzraksti `izvadi_tabulu(dati, platums=10)`, kas izvada vērtības izlīdzinātās kolonnās.
+17. Uzraksti `sasveicinies(vards, sveiciens="Sveiks")` un izsauc to abos veidos.
+18. Uzraksti `cena_ar_pvn(cena, likme=0.21)`, kas atgriež cenu ar PVN.
+19. Uzraksti `atkartot(teksts, reizes=3)`.
+20. Uzraksti `noapalot(skaitlis, cipari=2)`, kas atgriež noapaļotu vērtību.
+21. ★ Uzraksti `izvadi_tabulu(dati, platums=10)`, kas izvada vērtības izlīdzinātās kolonnās.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 18. uzdevums
 
 ## 10-033 · Praktikums: funkciju rakstīšana
 `prakse` · FV5 (dators)
@@ -141,18 +142,18 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 15' — **FV5** pie datora
 
 **Uzdevumi**
-1. **Kalkulators.** Uzraksti četras funkcijas (saskaitīt, atņemt, reizināt, dalīt), katra
+22. **Kalkulators.** Uzraksti četras funkcijas (saskaitīt, atņemt, reizināt, dalīt), katra
    atgriež rezultātu. Programma prasa divus skaitļus un darbību un izvada atbildi.
    Dalīšanā ar nulli izvada paziņojumu, nevis avarē.
-2. **Ģeometrija.** Uzraksti funkcijas `riņķa_laukums(r)`, `taisnstura_laukums(a, b)` un
+23. **Ģeometrija.** Uzraksti funkcijas `riņķa_laukums(r)`, `taisnstura_laukums(a, b)` un
    `trijstura_laukums(a, h)`. Programma prasa figūru un tās izmērus.
-3. ★ **Vienību pārveidotājs.** Uzraksti funkcijas pārveidošanai starp km/jūdzēm, kg/mārciņām
+24. ★ **Vienību pārveidotājs.** Uzraksti funkcijas pārveidošanai starp km/jūdzēm, kg/mārciņām
    un °C/°F. Programma piedāvā izvēlni.
 
-**Mājasdarbs:** pabeigt 1. uzdevumu
+**Mājasdarbs:** pabeigt 22. uzdevumu
 
 ## 10-034 · Uzdevuma sadalīšana funkcijās
-`jaukta` · `kods/funkcijas.py` §5
+`jaukta` · `teorija.py` §5
 
 **Tēma:** Kompleksa uzdevuma sadalīšana mazākos posmos.
 **SR:** Sadala doto uzdevumu funkcijās un pamato sadalījumu.
@@ -165,17 +166,17 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — kā saprast, ka funkcija ir par lielu
 
 **Uzdevumi**
-1. Burtnīcā: dota uzdevuma apraksts par bibliotēkas grāmatu uzskaiti. Pieraksti, kādas
+25. Burtnīcā: dota uzdevuma apraksts par bibliotēkas grāmatu uzskaiti. Pieraksti, kādas
    funkcijas tev būtu vajadzīgas, un katrai — nosaukumu un parametrus. Kodu nerakstīt.
-2. Burtnīcā: tas pats skolas ēdnīcas pasūtījumu sistēmai.
-3. Datorā: realizē trīs no savām 1. uzdevuma funkcijām.
-4. ★ Paņem savu garāko līdzšinējo programmu un pārraksti to tā, lai galvenā daļa būtu
+26. Burtnīcā: tas pats skolas ēdnīcas pasūtījumu sistēmai.
+27. Datorā: realizē trīs no savām 25. uzdevuma funkcijām.
+28. ★ Paņem savu garāko līdzšinējo programmu un pārraksti to tā, lai galvenā daļa būtu
    ne garāka par 15 rindām un pārējais būtu funkcijās.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 27. uzdevums
 
 ## 10-035 · Mainīgā darbības apgabals
-`prakse` · `kods/funkcijas.py` §6
+`prakse` · `teorija.py` §6
 
 **Tēma:** Lokāli un globāli mainīgie.
 **SR:** Skaidro, kur mainīgais ir pieejams, un izvairās no globālu mainīgo lietošanas funkcijās.
@@ -188,16 +189,16 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — biežākā kļūda: funkcija strādā tikai ar konkrētu mainīgo nosaukumu
 
 **Uzdevumi**
-1. Nepalaižot kodu, pieraksti, ko izvadīs katrs no trim dotajiem fragmentiem (uz tāfeles).
-2. Dota funkcija, kas izmanto globālu mainīgo. Pārraksti to tā, lai vērtību saņem kā parametru.
-3. Uzraksti funkciju `skaitit(saraksts, vertiba)`, kas neizmanto neko no ārpuses.
-4. ★ Uzraksti divas funkcijas, kurās ir vienāds lokālā mainīgā nosaukums, un parādi, ka tās
+29. Nepalaižot kodu, pieraksti, ko izvadīs katrs no trim dotajiem fragmentiem (uz tāfeles).
+30. Dota funkcija, kas izmanto globālu mainīgo. Pārraksti to tā, lai vērtību saņem kā parametru.
+31. Uzraksti funkciju `skaitit(saraksts, vertiba)`, kas neizmanto neko no ārpuses.
+32. ★ Uzraksti divas funkcijas, kurās ir vienāds lokālā mainīgā nosaukums, un parādi, ka tās
    viena otru netraucē.
 
-**Mājasdarbs:** 2. uzdevums
+**Mājasdarbs:** 30. uzdevums
 
 ## 10-036 · Iebūvētās funkcijas un dokumentācija
-`prakse` · `kods/funkcijas.py` §7
+`prakse` · `teorija.py` §7
 
 **Tēma:** Iebūvētās funkcijas. Programmēšanas valodas dokumentācijas lietošana.
 **SR:** Atrod dokumentācijā vajadzīgo funkciju un izmanto to savā programmā.
@@ -210,16 +211,16 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — kā uzdot jautājumu dokumentācijai, nevis čatam
 
 **Uzdevumi**
-1. Atrodi dokumentācijā, ko dara `round()` ar otro parametru, un uzraksti piemēru.
-2. Atrodi, kā `abs()` darbojas ar decimāldaļām.
-3. Izmanto `min()` un `max()` savā 10-025 uzdevumā un salīdzini ar savu ciklu.
-4. Atrodi moduli `random` un uzraksti programmu, kas izvada nejaušu skaitli no 1 līdz 6.
-5. ★ Atrodi funkciju, kas noapaļo uz augšu (nevis uz tuvāko), un pieraksti, kurā modulī tā ir.
+33. Atrodi dokumentācijā, ko dara `round()` ar otro parametru, un uzraksti piemēru.
+34. Atrodi, kā `abs()` darbojas ar decimāldaļām.
+35. Izmanto `min()` un `max()` savā 10-025 uzdevumā un salīdzini ar savu ciklu.
+36. Atrodi moduli `random` un uzraksti programmu, kas izvada nejaušu skaitli no 1 līdz 6.
+37. ★ Atrodi funkciju, kas noapaļo uz augšu (nevis uz tuvāko), un pieraksti, kurā modulī tā ir.
 
-**Mājasdarbs:** 4. uzdevums
+**Mājasdarbs:** 36. uzdevums
 
 ## 10-037 · Koda stils un komentāri
-`jaukta` · `kods/funkcijas.py` §8
+`jaukta` · `teorija.py` §8
 
 **Tēma:** Koda pieraksta stils. Komentāri un funkcijas apraksts.
 **SR:** Noformē kodu atbilstoši labās prakses principiem un apraksta funkciju ar komentāru.
@@ -232,13 +233,13 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — savstarpēja koda apmaiņa un viens ieteikums katram
 
 **Uzdevumi**
-1. Burtnīcā: pārraksti doto funkciju ar jēgpilniem nosaukumiem.
-2. Burtnīcā: katrai no trim funkcijām uzraksti vienas rindas aprakstu.
-3. Datorā: paņem savu 10-033 kalkulatoru un noformē to pēc visiem sešiem principiem.
-4. ★ Atrodi savā vecajā kodā komentāru, kas tikai atkārto to, ko kods jau pasaka, un
+38. Burtnīcā: pārraksti doto funkciju ar jēgpilniem nosaukumiem.
+39. Burtnīcā: katrai no trim funkcijām uzraksti vienas rindas aprakstu.
+40. Datorā: paņem savu 10-033 kalkulatoru un noformē to pēc visiem sešiem principiem.
+41. ★ Atrodi savā vecajā kodā komentāru, kas tikai atkārto to, ko kods jau pasaka, un
    pārraksti to par komentāru, kas skaidro **kāpēc**.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 40. uzdevums
 
 ## 10-038 · Git komandrindā un licences
 `prakse`
@@ -254,16 +255,16 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — labs commit apraksts: ko tu darīji, nevis “update”
 
 **Uzdevumi**
-1. Izpildi pilnu ciklu komandrindā: izmaini failu, `git status`, `git add`, `git commit`,
+42. Izpildi pilnu ciklu komandrindā: izmaini failu, `git status`, `git add`, `git commit`,
    `git push`. Pārbaudi rezultātu GitHub.
-2. Apskati savu repozitorija vēsturi ar `git log --oneline`. Cik commit tev ir?
-3. Salīdzini MIT un GPL licences un pieraksti `README.md`, kuru izvēlējies savam
+43. Apskati savu repozitorija vēsturi ar `git log --oneline`. Cik commit tev ir?
+44. Salīdzini MIT un GPL licences un pieraksti `README.md`, kuru izvēlējies savam
    repozitorijam un kāpēc.
-4. Pārraksti trīs savus vecos commit aprakstus tā, kā tie būtu jāraksta (tikai tekstā,
+45. Pārraksti trīs savus vecos commit aprakstus tā, kā tie būtu jāraksta (tikai tekstā,
    vēsturi nemainām).
-5. ★ Uzzini, ko dara `git diff`, un parādi ar to savu pēdējo izmaiņu.
+46. ★ Uzzini, ko dara `git diff`, un parādi ar to savu pēdējo izmaiņu.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 44. uzdevums
 
 ## 10-039 · Programmatūras prasību specifikācija
 `teorija`
@@ -293,11 +294,11 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 10' — pāros: otra specifikācija, tas pats patstāvīgi
 
 **Uzdevumi**
-1. Burtnīcā: dotajai specifikācijai pieraksti funkciju sarakstu — nosaukums, parametri,
+47. Burtnīcā: dotajai specifikācijai pieraksti funkciju sarakstu — nosaukums, parametri,
    ko atgriež. Kodu nerakstīt.
-2. Burtnīcā: atzīmē specifikācijā vietas, kas ir neskaidras vai pretrunīgas, un pieraksti,
+48. Burtnīcā: atzīmē specifikācijā vietas, kas ir neskaidras vai pretrunīgas, un pieraksti,
    ko tu jautātu pasūtītājam.
-3. ★ Uzraksti specifikācijai vienu papildu prasību, kas tev šķiet trūkstoša, un pamato.
+49. ★ Uzraksti specifikācijai vienu papildu prasību, kas tev šķiet trūkstoša, un pamato.
 
 **Mājasdarbs:** —
 
@@ -314,9 +315,9 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — commit ar jēgpilnu aprakstu
 
 **Uzdevumi**
-1. Realizē specifikācijā aprakstītās funkcijas. Šodienas mērķis: ievade un vismaz divas
+50. Realizē specifikācijā aprakstītās funkcijas. Šodienas mērķis: ievade un vismaz divas
    funkcijas strādā.
-2. ★ Pievieno ievades validāciju arī tur, kur specifikācija to tieši neprasa, un pieraksti
+51. ★ Pievieno ievades validāciju arī tur, kur specifikācija to tieši neprasa, un pieraksti
    komentārā, kāpēc.
 
 **Mājasdarbs:** commit ar paveikto
@@ -334,9 +335,9 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 - 5' — apmaināmies programmām pāros un pārbaudām viens otra darbu pret to pašu specifikāciju
 
 **Uzdevumi**
-1. Pabeidz programmu un izpildi pašpārbaudi pret specifikāciju.
-2. Pieraksti, kuri punkti nav izpildīti un kāpēc.
-3. ★ Atrodi klasesbiedra programmā vienu neatbilstību specifikācijai un norādi to
+52. Pabeidz programmu un izpildi pašpārbaudi pret specifikāciju.
+53. Pieraksti, kuri punkti nav izpildīti un kāpēc.
+54. ★ Atrodi klasesbiedra programmā vienu neatbilstību specifikācijai un norādi to
    cieņpilnā formā: kas prasīts, kas notiek, ko ieteiktu.
 
 **Mājasdarbs:** gatavoties SV3
@@ -381,7 +382,7 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
   arī sadalīšanā: ja nosaukumā jāliek “un”, funkcija dara par daudz.
 - **Specifikācija nav uzdevuma teksts.** 10-039 un 10-040 mērķis ir tieši tas, ka skolēns
   lasa dokumentu, kas rakstīts nevis viņam, bet izstrādātājam vispār. Pirmā reakcija būs
-  “te nav pateikts, ko darīt” — tā ir pareizā reakcija, un no tās sākas 10-040 2. uzdevums.
+  “te nav pateikts, ko darīt” — tā ir pareizā reakcija, un no tās sākas 10-040 48. uzdevums.
 - **SV3 ir divu stundu darbs.** Ja starp 10-043 un 10-044 ir pārtraukums vai cita diena,
   kods paliek repozitorijā un darbs turpinās no tā. Tieši tāpēc commit disciplīna ir
   vērtēšanas kritērijs, nevis ieteikums.

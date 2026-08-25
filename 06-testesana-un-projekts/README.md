@@ -6,10 +6,11 @@ atkļūdot risinājumu?” un 1. temata komplekss sasniedzamais rezultāts
 **Bloka mērķis:** atrast un novērst kļūdas savā un citu kodā, izstrādāt testa piemērus un
 pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas gaitu.
 
-**Kods:** [`kods/testesana.py`](kods/testesana.py) · **Projekts:** [`projekts.md`](projekts.md)
+**Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
+**Projekts:** [`projekts.md`](projekts.md)
 **Noslēgums:** SV6 — projekta demonstrācija un aizstāvēšana (10-099, 10-100)
 
-<!-- TABULA:SAKUMS · pārģenerē ar: python3 bin/tabula.py 06-testesana-un-projekts/README.md -->
+<!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 06-testesana-un-projekts/README.md && python3 bin/darbafails.py 06-testesana-un-projekts -->
 
 | Nr. | Tēma | Sasniedzamais rezultāts |
 | --- | --- | --- |
@@ -41,7 +42,7 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 ---
 
 ## 10-079 · Kļūdu veidi
-`teorija` · `kods/testesana.py` §1
+`teorija` · `teorija.py` §1
 
 **Tēma:** Kļūdu veidi: sintakses, izpildlaika un loģiskās kļūdas.
 **SR:** Atšķir sintakses, izpildlaika un loģisko kļūdu un nosauc, kad katra parādās.
@@ -62,7 +63,7 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 **Mājasdarbs:** 2. uzdevums
 
 ## 10-080 · Kļūdas paziņojuma lasīšana
-`prakse` · `kods/testesana.py` §2
+`prakse` · `teorija.py` §2
 
 **Tēma:** Kļūdas paziņojuma uzbūve un lasīšana.
 **SR:** Izlasa kļūdas paziņojumu, atrod kļūdas vietu un izlabo to.
@@ -75,15 +76,15 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 5' — biežākie kļūdu tipi un ko tie parasti nozīmē
 
 **Uzdevumi**
-1. Piecām kļūdainām programmām nolasi paziņojumu un pieraksti rindas numuru un kļūdas tipu.
-2. Izlabo visas piecas.
-3. Uzraksti, ko nozīmē `NameError`, `TypeError`, `ValueError`, `IndexError`, `KeyError`.
-4. ★ Izraisi katru no piecām kļūdām ar nolūku un pieraksti, ar kādu kodu tas izdevās.
+4. Piecām kļūdainām programmām nolasi paziņojumu un pieraksti rindas numuru un kļūdas tipu.
+5. Izlabo visas piecas.
+6. Uzraksti, ko nozīmē `NameError`, `TypeError`, `ValueError`, `IndexError`, `KeyError`.
+7. ★ Izraisi katru no piecām kļūdām ar nolūku un pieraksti, ar kādu kodu tas izdevās.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 6. uzdevums
 
 ## 10-081 · Atkļūdošanas rīki
-`prakse` · `kods/testesana.py` §3
+`prakse` · `teorija.py` §3
 
 **Tēma:** Atkļūdošanas rīki koda redaktorā.
 **SR:** Lieto pārtraukumpunktus un izpildi pa soļiem, lai atrastu kļūdas vietu.
@@ -96,16 +97,16 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 5' — kad `print` ir ātrāks par atkļūdotāju
 
 **Uzdevumi**
-1. Uzliec pārtraukumpunktu dotajā programmā un izpildi to pa soļiem. Pieraksti mainīgo
+8. Uzliec pārtraukumpunktu dotajā programmā un izpildi to pa soļiem. Pieraksti mainīgo
    vērtības katrā solī.
-2. Atrodi ar atkļūdotāju kļūdu programmā, kurā cikls izpildās par vienu reizi par daudz.
-3. Salīdzini: to pašu kļūdu atrodi ar `print` izsaukumiem. Kurš veids bija ātrāks?
-4. ★ Programmā ar ligzdotiem cikliem atrodi, kurā solī vērtība kļūst nepareiza.
+9. Atrodi ar atkļūdotāju kļūdu programmā, kurā cikls izpildās par vienu reizi par daudz.
+10. Salīdzini: to pašu kļūdu atrodi ar `print` izsaukumiem. Kurš veids bija ātrāks?
+11. ★ Programmā ar ligzdotiem cikliem atrodi, kurā solī vērtība kļūst nepareiza.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 10. uzdevums
 
 ## 10-082 · Loģisko kļūdu meklēšana
-`prakse` · `kods/testesana.py` §4
+`prakse` · `teorija.py` §4
 
 **Tēma:** Loģiskās kļūdas. Programma strādā, bet dara nepareizi.
 **SR:** Atrod loģisko kļūdu, salīdzinot programmas rezultātu ar sagaidāmo.
@@ -118,16 +119,16 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 5' — kāpēc loģiskās kļūdas ir bīstamākās
 
 **Uzdevumi**
-1. Dotā programma aprēķina vidējo atzīmi nepareizi. Atrodi, kur.
-2. Dotā programma nekad neizvada `Karsts`. Kāpēc?
-3. Dotā programma saskaita par vienu elementu par daudz. Kāpēc?
-4. ★ Dotā programma strādā pareizi ar pozitīviem skaitļiem, bet nepareizi ar negatīviem.
+12. Dotā programma aprēķina vidējo atzīmi nepareizi. Atrodi, kur.
+13. Dotā programma nekad neizvada `Karsts`. Kāpēc?
+14. Dotā programma saskaita par vienu elementu par daudz. Kāpēc?
+15. ★ Dotā programma strādā pareizi ar pozitīviem skaitļiem, bet nepareizi ar negatīviem.
    Atrodi cēloni.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 14. uzdevums
 
 ## 10-083 · Testa piemēri
-`jaukta` · `kods/testesana.py` §5
+`jaukta` · `teorija.py` §5
 
 **Tēma:** Testa piemēri: ievades un izvades pāri.
 **SR:** Izstrādā testa piemērus dotam uzdevuma aprakstam.
@@ -140,16 +141,16 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 5' — cik testu ir pietiekami?
 
 **Uzdevumi**
-1. Burtnīcā: funkcijai `biletes_cena(vecums)` izstrādā 6 testa piemērus tabulas veidā —
+16. Burtnīcā: funkcijai `biletes_cena(vecums)` izstrādā 6 testa piemērus tabulas veidā —
    ievade, sagaidāmā izvade, kāpēc šis tests vajadzīgs.
-2. Burtnīcā: tas pats funkcijai, kas pārbauda paroles garumu.
-3. Datorā: izpildi savus testus ar reālu funkciju un pieraksti rezultātus.
-4. ★ Atrodi testa piemēru, kas dotajā funkcijā atklāj kļūdu, kuru pārējie testi nepamana.
+17. Burtnīcā: tas pats funkcijai, kas pārbauda paroles garumu.
+18. Datorā: izpildi savus testus ar reālu funkciju un pieraksti rezultātus.
+19. ★ Atrodi testa piemēru, kas dotajā funkcijā atklāj kļūdu, kuru pārējie testi nepamana.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 18. uzdevums
 
 ## 10-084 · Robežgadījumi
-`prakse` · `kods/testesana.py` §6
+`prakse` · `teorija.py` §6
 
 **Tēma:** Robežgadījumi un nederīga ievade.
 **SR:** Nosaka uzdevuma robežgadījumus un pārbauda programmas darbību tajos.
@@ -162,12 +163,12 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 5' — kur robežgadījumi sastopami ikdienā (paroles, vecums, datumi)
 
 **Uzdevumi**
-1. Dotajai funkcijai uzskaiti visus robežgadījumus un pārbaudi katru.
-2. Atrodi trīs dotajās programmās kļūdu, kas parādās tikai robežvērtībā.
-3. Papildini savu 10-033 kalkulatoru ar dalīšanu ar nulli un pārbaudi to.
-4. ★ Uzraksti funkciju, kas pārbauda datumu, un notestē to ar 29. februāri.
+20. Dotajai funkcijai uzskaiti visus robežgadījumus un pārbaudi katru.
+21. Atrodi trīs dotajās programmās kļūdu, kas parādās tikai robežvērtībā.
+22. Papildini savu 10-033 kalkulatoru ar dalīšanu ar nulli un pārbaudi to.
+23. ★ Uzraksti funkciju, kas pārbauda datumu, un notestē to ar 29. februāri.
 
-**Mājasdarbs:** 3. uzdevums
+**Mājasdarbs:** 22. uzdevums
 
 ## 10-085 · Testa plāns
 `jaukta` · FV11 (papīrs)
@@ -182,10 +183,10 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 15' — uzdevumi
 
 **Uzdevumi**
-1. Izveido testa plānu savai 10-033 kalkulatora programmai (vismaz 8 testi).
-2. Izpildi plānu un aizpildi faktisko rezultātu kolonnu.
-3. Pieraksti secinājumus: kas neizdevās un ko ar to darīsi.
-4. ★ Pievieno testa plānam vismaz divus testus, kas pārbauda nederīgu ievadi.
+24. Izveido testa plānu savai 10-033 kalkulatora programmai (vismaz 8 testi).
+25. Izpildi plānu un aizpildi faktisko rezultātu kolonnu.
+26. Pieraksti secinājumus: kas neizdevās un ko ar to darīsi.
+27. ★ Pievieno testa plānam vismaz divus testus, kas pārbauda nederīgu ievadi.
 
 **Mājasdarbs:** pabeigt testa plānu
 
@@ -202,10 +203,10 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 - 10' — saņemam ziņojumus par savu programmu un labojam vismaz vienu
 
 **Uzdevumi**
-1. Notestē klasesbiedra programmu pēc sava testa plāna.
-2. Uzraksti vismaz divus kļūdas ziņojumus pēc parauga: darbība, sagaidāmais, faktiskais.
-3. Izlabo vismaz vienu kļūdu, ko atrada tavā programmā.
-4. ★ Uzraksti ziņojumu par lietojamības problēmu, kas nav kļūda — kaut ko, kas strādā, bet
+28. Notestē klasesbiedra programmu pēc sava testa plāna.
+29. Uzraksti vismaz divus kļūdas ziņojumus pēc parauga: darbība, sagaidāmais, faktiskais.
+30. Izlabo vismaz vienu kļūdu, ko atrada tavā programmā.
+31. ★ Uzraksti ziņojumu par lietojamības problēmu, kas nav kļūda — kaut ko, kas strādā, bet
    ir neērti.
 
 **Mājasdarbs:** izlabot atrastās kļūdas
