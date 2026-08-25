@@ -2,7 +2,7 @@
 # 05. SIMBOLU VIRKNES UN DATNES — DARBA FAILS
 # ==========================================================
 # Šeit raksti savus risinājumus.
-# Teorija, piemēri un metožu saraksts: teorija.py
+# Teorija, piemēri un atgādne: teorija.py
 # Uzdevumu numuri iet cauri visam blokam.
 # ==========================================================
 

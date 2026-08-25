@@ -15,6 +15,10 @@ from pathlib import Path
 STUNDA = re.compile(r"^## (\d{2}-\d{3}) · (.+)$", re.M)
 TUKSAS_RINDAS = 4          # cik tukšu rindu atstāt risinājumam
 
+# Darba faila valodu nosaka bloka teorijas fails. Ja tāda nav, uzdevumi
+# ir dokumenti, nevis kods, un darba fails ir markdown.
+KOMENTARS = {".py": "#", ".js": "//", ".sql": "--"}
+
 
 def stundas(teksts):
     atzimes = [(m.group(1), m.group(2), m.start(), m.end()) for m in STUNDA.finditer(teksts)]
@@ -70,46 +74,73 @@ def bez_markdown(rinda):
     return rinda
 
 
+def valoda(katalogs):
+    """Atgriež (paplašinājums, komentāra prefikss) pēc teorijas faila."""
+    for fails in sorted(katalogs.glob("teorija.*")):
+        if fails.suffix in KOMENTARS:
+            return fails.suffix, KOMENTARS[fails.suffix]
+    return ".md", None
+
+
 def generet(kataloga_vards):
     katalogs = Path(kataloga_vards)
     readme = katalogs / "README.md"
     if not readme.exists():
         return
+    paplasinajums, k = valoda(katalogs)
     teksts = readme.read_text(encoding="utf-8")
     virsraksts = teksts.split("\n", 1)[0].lstrip("# ").strip()
 
-    izvade = [
-        "# " + "=" * 58,
-        f"# {virsraksts.upper()} — DARBA FAILS",
-        "# " + "=" * 58,
-        "# Šeit raksti savus risinājumus.",
-        "# Teorija, piemēri un metožu saraksts: teorija.py",
-        "# Uzdevumu numuri iet cauri visam blokam.",
-        "# " + "=" * 58,
-        "",
-        "",
-    ]
+    if k:
+        izvade = [
+            f"{k} " + "=" * 58,
+            f"{k} {virsraksts.upper()} — DARBA FAILS",
+            f"{k} " + "=" * 58,
+            f"{k} Šeit raksti savus risinājumus.",
+            f"{k} Teorija, piemēri un atgādne: teorija{paplasinajums}",
+            f"{k} Uzdevumu numuri iet cauri visam blokam.",
+            f"{k} " + "=" * 58,
+            "",
+            "",
+        ]
+    else:
+        izvade = [
+            f"# {virsraksts} — darba fails",
+            "",
+            "Šeit raksti savas atbildes. Uzdevumu numuri iet cauri visam blokam.",
+            "",
+        ]
 
     skaits = 0
     for nr, nosaukums, kartite in stundas(teksts):
         saraksts = list(uzdevumi(kartite))
         if not saraksts:
             continue
-        izvade += ["# " + "-" * 58, f"# {nr} · {nosaukums}", "# " + "-" * 58, ""]
+        if k:
+            izvade += [f"{k} " + "-" * 58, f"{k} {nr} · {nosaukums}", f"{k} " + "-" * 58, ""]
+        else:
+            izvade += [f"## {nr} · {nosaukums}", ""]
         for numurs, rindas in saraksts:
             skaits += 1
             pirma = rindas[0]
             zvaigzne = pirma.startswith("★")
             teksts_r = pirma[1:].strip() if zvaigzne else pirma
-            prefikss = f"# {numurs}. " + ("★ " if zvaigzne else "")
-            izvade.append(prefikss + bez_markdown(teksts_r))
-            for papildus in rindas[1:]:
-                izvade.append("#    " + bez_markdown(papildus) if papildus.strip() else "#")
-            izvade += [""] * TUKSAS_RINDAS
+            if k:
+                prefikss = f"{k} {numurs}. " + ("★ " if zvaigzne else "")
+                izvade.append(prefikss + bez_markdown(teksts_r))
+                for papildus in rindas[1:]:
+                    izvade.append(f"{k}    " + bez_markdown(papildus) if papildus.strip() else k)
+                izvade += [""] * TUKSAS_RINDAS
+            else:
+                izvade.append(f"**{numurs}.** " + ("★ " if zvaigzne else "") + teksts_r)
+                for papildus in rindas[1:]:
+                    izvade.append(papildus)
+                izvade += ["", "", "---", ""]
         izvade.append("")
 
-    (katalogs / "uzdevumi.py").write_text("\n".join(izvade).rstrip() + "\n", encoding="utf-8")
-    print(f"  {katalogs}/uzdevumi.py: {skaits} uzdevumi")
+    fails = katalogs / f"uzdevumi{paplasinajums}"
+    fails.write_text("\n".join(izvade).rstrip() + "\n", encoding="utf-8")
+    print(f"  {fails}: {skaits} uzdevumi")
 
 
 if __name__ == "__main__":
