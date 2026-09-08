@@ -13,16 +13,20 @@
 
 # 1. Uzraksti programmu, kas izvada trīs rindas: savu vārdu, klasi un skolu.
 
-
-
+print("Atis")
+print("Tukuma Raiņa Valsts ģimnāzija")
+print("12.c")
 
 # 2. Uzraksti programmu, kas izvada savu vizītkarti rāmītī no zvaigznītēm:
-#    **
-#    * Anna   *
-#    * 10.a   *
-#    **
+#    **********
+#    * Atis   *
+#    * 12.c   *
+#    **********
 
-
+print("**********")
+print("* Atis   *") 
+print("* 12.c   *")
+print("**********")
 
 
 # 3. ★ Izvadi ASCII zīmējumu (māju, eglīti vai kaķi), kas aizņem vismaz 6 rindas. Atstarpēm
@@ -59,25 +63,34 @@
 # 7. Izveido mainīgos savam vārdam, vecumam un vidējai atzīmei. Izvadi katru atsevišķā rindā
 #    tā, lai izvadē būtu redzams arī paskaidrojums, piemēram Vecums: 16.
 
-
-
+vecums = 26
+print("Vecums:", vecums)
+print(f"Vecums: {vecums}")
 
 # 8. Doti a = 7 un b = 3. Izvadi to summu, starpību un reizinājumu, katru jaunā rindā.
 
-
-
+a = 7
+b = 3
+print(a + b)
+print(a - b)
+print(a * b)
 
 # 9. Programmā ir nosaukumi x, dat1, TEMP, mansSkaitlis, n. Katram izdomā jēgpilnu
 #    nosaukumu mūsu stilā un pieraksti komentārā, ko tas glabā.
 
-
-
+vecums = 16 # nevis x
+datoraMarka = "Apple" # nevis dat1
+TEMPERATURA = 13 # nevis TEMP
+speletajaNumurs = 5 # nevis mansSkaitlis
+skolenuSkaits = 13 # nevis n
 
 # 10. Izveido mainīgo krajumi = 250. Pieskaiti tam 40, tad atņem 75, izvadot rezultātu pēc
 #    katras darbības.
 
-
-
+krajumi = 250
+krajumi = krajumi + 40
+krajumi = krajumi - 75
+print(krajumi)
 
 # 11. ★ Doti a = 5 un b = 9. Samaini to vērtības vietām, neizmantojot trešo mainīgo.
 

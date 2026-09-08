@@ -29,6 +29,7 @@
 # Mūsu vienošanās visā kursā:
 #   - nosaukums apraksta JĒGU, nevis tipu:  vecums, nevis x vai int1
 #   - vairāki vārdi ar apakšsvītru:         videja_atzime
+#   - vairāki vārdi ar lielo burtu, sākot no otrā vārda:    videjaAtzime
 #   - konstantes ar lielajiem burtiem:      PVN_LIKME
 
 vards = "Anna"
@@ -40,17 +41,17 @@ PVN_LIKME = 0.21
 # print(vecums)
 
 # Vērtību var nomainīt jebkurā brīdī — tāpēc jau tas ir "mainīgais":
-# vecums = vecums + 1
-# print(vecums)
-
+vecums = vecums + 1
+print(vecums)
+# print(vards)
 
 # ============================================================
 # 2. DATU TIPI                                         [S05]
 # ============================================================
-# int   — vesels skaitlis          10, -3, 0
-# float — decimāldaļa              3.14, -0.5
-# str   — teksts (simbolu virkne)  "Anna", "10"
-# bool  — loģiskā vērtība          True, False
+# int   — vesels skaitlis(integer)          10, -3, 0
+# float — decimāldaļa(floating point)       3.14, -0.5
+# str   — teksts (simbolu virkne)(string)   "Anna", "10"
+# bool  — loģiskā vērtība(boolean)          True, False
 
 skaits = 10          # int
 cena = 4.99          # float
