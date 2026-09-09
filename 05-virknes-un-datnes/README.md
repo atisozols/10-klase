@@ -11,24 +11,24 @@ strukturētas datnes (CSV).
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 05-virknes-un-datnes/README.md && python3 bin/darbafails.py 05-virknes-un-datnes -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-063 | Simbolu virkne. Indeksēšana un garums. | Piekļūst virknes simboliem pēc indeksa un nosaka virknes garumu. |
-| 10-064 | Virknes sagriešana. Apakšvirknes iegūšana. | Iegūst virknes daļu ar sagriešanu. |
-| 10-065 | Simbolu virkņu metodes: reģistrs, atstarpju noņemšana, aizvietošana. | Lieto virkņu metodes teksta sakārtošanai. |
-| 10-066 | Apakšvirknes meklēšana un skaitīšana. | Pārbauda, vai virknē ir dotā apakšvirkne, un atrod tās pozīciju. |
-| 10-067 | Praktikums: teksta apstrāde. | Patstāvīgi apstrādā tekstu, izmantojot virkņu metodes. |
-| 10-068 | Virknes sadalīšana un savienošana. | Sadala virkni sarakstā ar `split()` un savieno sarakstu virknē ar `join()`. |
-| 10-069 | Virknes apstaigāšana ar ciklu. Simbolu apstrāde. | Apstaigā virkni ar ciklu un apstrādā katru simbolu. |
-| 10-070 | Virknes veidošana un formatēta izvade. | Veido formatētu izvadi ar f-virknēm, izlīdzinot kolonnas. |
-| 10-071 | Teksta datnes lasīšana. | Atver datni, nolasa tās saturu un aizver to. |
-| 10-072 | Datnes rakstīšana un papildināšana. | Ieraksta datus datnē un papildina esošu datni. |
-| 10-073 | Strukturētas datnes. CSV formāts. | Nolasa CSV datni un pārveido tās saturu sarakstā vai vārdnīcā. |
-| 10-074 | Datu saglabāšana CSV formātā. | Saglabā apstrādātos datus CSV datnē turpmākai izmantošanai. |
-| 10-075 | Datu validācija. Trūkstošas un nederīgas vērtības. | Pārbauda datu derīgumu un apstrādā trūkstošas vērtības. |
-| 10-076 | Praktikums: datu ieguve, apstrāde un saglabāšana. | Nolasa datus no datnes, apstrādā tos un saglabā rezultātu. |
-| 10-077 | Virknes un datnes: atkārtojums. Kods ar roku. | Atkārto bloka jēdzienus un vingrinās rakstīt kodu ar roku. |
-| 10-078 | Pārbaudes darbs: simbolu virknes, datnes, CSV. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-063 | Simbolu virkne. Indeksēšana un garums. | Piekļūst virknes simboliem pēc indeksa un nosaka virknes garumu. |  |
+| 10-064 | Virknes sagriešana. Apakšvirknes iegūšana. | Iegūst virknes daļu ar sagriešanu. |  |
+| 10-065 | Simbolu virkņu metodes: reģistrs, atstarpju noņemšana, aizvietošana. | Lieto virkņu metodes teksta sakārtošanai. |  |
+| 10-066 | Apakšvirknes meklēšana un skaitīšana. | Pārbauda, vai virknē ir dotā apakšvirkne, un atrod tās pozīciju. |  |
+| 10-067 | Praktikums: teksta apstrāde. | Patstāvīgi apstrādā tekstu, izmantojot virkņu metodes. | **FV9** (dators) |
+| 10-068 | Virknes sadalīšana un savienošana. | Sadala virkni sarakstā ar `split()` un savieno sarakstu virknē ar `join()`. |  |
+| 10-069 | Virknes apstaigāšana ar ciklu. Simbolu apstrāde. | Apstaigā virkni ar ciklu un apstrādā katru simbolu. |  |
+| 10-070 | Virknes veidošana un formatēta izvade. | Veido formatētu izvadi ar f-virknēm, izlīdzinot kolonnas. |  |
+| 10-071 | Teksta datnes lasīšana. | Atver datni, nolasa tās saturu un aizver to. |  |
+| 10-072 | Datnes rakstīšana un papildināšana. | Ieraksta datus datnē un papildina esošu datni. |  |
+| 10-073 | Strukturētas datnes. CSV formāts. | Nolasa CSV datni un pārveido tās saturu sarakstā vai vārdnīcā. |  |
+| 10-074 | Datu saglabāšana CSV formātā. | Saglabā apstrādātos datus CSV datnē turpmākai izmantošanai. |  |
+| 10-075 | Datu validācija. Trūkstošas un nederīgas vērtības. | Pārbauda datu derīgumu un apstrādā trūkstošas vērtības. | **FV10** (papīrs) |
+| 10-076 | Praktikums: datu ieguve, apstrāde un saglabāšana. | Nolasa datus no datnes, apstrādā tos un saglabā rezultātu. |  |
+| 10-077 | Virknes un datnes: atkārtojums. Kods ar roku. | Atkārto bloka jēdzienus un vingrinās rakstīt kodu ar roku. |  |
+| 10-078 | Pārbaudes darbs: simbolu virknes, datnes, CSV. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. | **SV5** |
 
 <!-- TABULA:BEIGAS -->
 

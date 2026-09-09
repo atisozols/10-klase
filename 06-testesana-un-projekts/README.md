@@ -12,30 +12,30 @@ pabeigt programmu pēc specifikācijas, dokumentējot izstrādes un testēšanas
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 06-testesana-un-projekts/README.md && python3 bin/darbafails.py 06-testesana-un-projekts -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-079 | Kļūdu veidi: sintakses, izpildlaika un loģiskās kļūdas. | Atšķir sintakses, izpildlaika un loģisko kļūdu un nosauc, kad katra parādās. |
-| 10-080 | Kļūdas paziņojuma uzbūve un lasīšana. | Izlasa kļūdas paziņojumu, atrod kļūdas vietu un izlabo to. |
-| 10-081 | Atkļūdošanas rīki koda redaktorā. | Lieto pārtraukumpunktus un izpildi pa soļiem, lai atrastu kļūdas vietu. |
-| 10-082 | Loģiskās kļūdas. Programma strādā, bet dara nepareizi. | Atrod loģisko kļūdu, salīdzinot programmas rezultātu ar sagaidāmo. |
-| 10-083 | Testa piemēri: ievades un izvades pāri. | Izstrādā testa piemērus dotam uzdevuma aprakstam. |
-| 10-084 | Robežgadījumi un nederīga ievade. | Nosaka uzdevuma robežgadījumus un pārbauda programmas darbību tajos. |
-| 10-085 | Testa plāna izveide un testēšanas dokumentēšana. | Izveido testa plānu tabulas veidā un dokumentē testēšanas rezultātus. |
-| 10-086 | Citu izstrādāta risinājuma testēšana. Kļūdas ziņojums. | Notestē klasesbiedra programmu un uzraksta korektu kļūdas ziņojumu. |
-| 10-087 | Noslēguma projekts: specifikācijas izvēle un vērtēšanas kritēriji. | Izvēlas projekta specifikāciju un skaidro, kā tiks vērtēts rezultāts. |
-| 10-088 | Projekta plānošana: darbu saraksts un blokshēma. | Sadala projektu uzdevumos un pieraksta risinājuma gaitu blokshēmā vai pseidokodā. |
-| 10-089 | Projekta izstrāde. Datu ievade un pamata funkcijas. | Realizē specifikācijas pamatfunkcionalitāti un saglabā kodu repozitorijā. |
-| 10-090 | Projekta izstrāde. Datu apstrāde un aprēķini. | Realizē datu apstrādes funkcijas atbilstoši specifikācijai. |
-| 10-091 | Projekta izstrāde. Datu saglabāšana datnē. | Papildina projektu ar datu saglabāšanu un nolasīšanu no datnes. |
-| 10-092 | Starpposma demonstrācija un atgriezeniskā saite. | Demonstrē paveikto un sniedz citiem konkrētu, cieņpilnu atgriezenisko saiti. |
-| 10-093 | Projekta uzlabošana pēc atgriezeniskās saites. | Ievieš uzlabojumus, pamatojoties uz citu sniegto atgriezenisko saiti. |
-| 10-094 | Projekta testēšana pēc testa plāna. | Izveido un izpilda sava projekta testa plānu, dokumentējot rezultātus. |
-| 10-095 | Testēšanā atrasto kļūdu novēršana. | Novērš testēšanā atklātās kļūdas un atkārtoti pārbauda rezultātu. |
-| 10-096 | Projekta dokumentācija: README un lietotāja ceļvedis. | Uzraksta lietotājam saprotamu programmas aprakstu un lietošanas pamācību. |
-| 10-097 | Koda sakārtošana un pašpārbaude pret specifikāciju. | Salīdzina savu programmu ar specifikāciju un noformē kodu pēc labās prakses principiem. |
-| 10-098 | Projekta prezentācijas sagatavošana. | Sagatavo īsu demonstrāciju, kas parāda problēmu, risinājumu un izstrādes gaitu. |
-| 10-099 | Noslēguma projekta demonstrācija un aizstāvēšana. | Demonstrē izstrādāto risinājumu un pamato izstrādes laikā pieņemtos lēmumus. |
-| 10-100 | Noslēguma projekta demonstrācija un aizstāvēšana. Kursa noslēgums. | Demonstrē risinājumu; reflektē par gada laikā apgūto. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-079 | Kļūdu veidi: sintakses, izpildlaika un loģiskās kļūdas. | Atšķir sintakses, izpildlaika un loģisko kļūdu un nosauc, kad katra parādās. |  |
+| 10-080 | Kļūdas paziņojuma uzbūve un lasīšana. | Izlasa kļūdas paziņojumu, atrod kļūdas vietu un izlabo to. |  |
+| 10-081 | Atkļūdošanas rīki koda redaktorā. | Lieto pārtraukumpunktus un izpildi pa soļiem, lai atrastu kļūdas vietu. |  |
+| 10-082 | Loģiskās kļūdas. Programma strādā, bet dara nepareizi. | Atrod loģisko kļūdu, salīdzinot programmas rezultātu ar sagaidāmo. |  |
+| 10-083 | Testa piemēri: ievades un izvades pāri. | Izstrādā testa piemērus dotam uzdevuma aprakstam. |  |
+| 10-084 | Robežgadījumi un nederīga ievade. | Nosaka uzdevuma robežgadījumus un pārbauda programmas darbību tajos. |  |
+| 10-085 | Testa plāna izveide un testēšanas dokumentēšana. | Izveido testa plānu tabulas veidā un dokumentē testēšanas rezultātus. | **FV11** (papīrs) |
+| 10-086 | Citu izstrādāta risinājuma testēšana. Kļūdas ziņojums. | Notestē klasesbiedra programmu un uzraksta korektu kļūdas ziņojumu. |  |
+| 10-087 | Noslēguma projekts: specifikācijas izvēle un vērtēšanas kritēriji. | Izvēlas projekta specifikāciju un skaidro, kā tiks vērtēts rezultāts. |  |
+| 10-088 | Projekta plānošana: darbu saraksts un blokshēma. | Sadala projektu uzdevumos un pieraksta risinājuma gaitu blokshēmā vai pseidokodā. |  |
+| 10-089 | Projekta izstrāde. Datu ievade un pamata funkcijas. | Realizē specifikācijas pamatfunkcionalitāti un saglabā kodu repozitorijā. |  |
+| 10-090 | Projekta izstrāde. Datu apstrāde un aprēķini. | Realizē datu apstrādes funkcijas atbilstoši specifikācijai. |  |
+| 10-091 | Projekta izstrāde. Datu saglabāšana datnē. | Papildina projektu ar datu saglabāšanu un nolasīšanu no datnes. |  |
+| 10-092 | Starpposma demonstrācija un atgriezeniskā saite. | Demonstrē paveikto un sniedz citiem konkrētu, cieņpilnu atgriezenisko saiti. |  |
+| 10-093 | Projekta uzlabošana pēc atgriezeniskās saites. | Ievieš uzlabojumus, pamatojoties uz citu sniegto atgriezenisko saiti. |  |
+| 10-094 | Projekta testēšana pēc testa plāna. | Izveido un izpilda sava projekta testa plānu, dokumentējot rezultātus. |  |
+| 10-095 | Testēšanā atrasto kļūdu novēršana. | Novērš testēšanā atklātās kļūdas un atkārtoti pārbauda rezultātu. |  |
+| 10-096 | Projekta dokumentācija: README un lietotāja ceļvedis. | Uzraksta lietotājam saprotamu programmas aprakstu un lietošanas pamācību. |  |
+| 10-097 | Koda sakārtošana un pašpārbaude pret specifikāciju. | Salīdzina savu programmu ar specifikāciju un noformē kodu pēc labās prakses principiem. | **FV12** (dators) |
+| 10-098 | Projekta prezentācijas sagatavošana. | Sagatavo īsu demonstrāciju, kas parāda problēmu, risinājumu un izstrādes gaitu. |  |
+| 10-099 | Noslēguma projekta demonstrācija un aizstāvēšana. | Demonstrē izstrādāto risinājumu un pamato izstrādes laikā pieņemtos lēmumus. | **SV6** |
+| 10-100 | Noslēguma projekta demonstrācija un aizstāvēšana. Kursa noslēgums. | Demonstrē risinājumu; reflektē par gada laikā apgūto. | **SV6** |
 
 <!-- TABULA:BEIGAS -->
 

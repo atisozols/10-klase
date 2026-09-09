@@ -7,26 +7,26 @@ ievadi, veic aprēķinu un pieņem lēmumu ar zarošanos, un saglabāt to versij
 
 **Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
 **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
-**Noslēgums:** pārbaudes darbs 10-014
+**Noslēgums:** SV1 — papīra darbs (10-014)
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 01-vide-un-pamati/README.md && python3 bin/darbafails.py 01-vide-un-pamati -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-001 | Programmēšanas jēdziens. Kursa uzbūve un vērtēšana. Ergonomiska darba vieta. | Nosauc, kas ir programmēšana un kur to lieto; iekārto savu darba vietu atbilstoši ergonomikas prasībām. |
-| 10-002 | Izstrādes vide. Python un koda redaktors. Pirmā programma. | Uzstāda un palaiž izstrādes vidi; uzraksta un izpilda programmu, kas izvada tekstu. |
-| 10-003 | Versiju vadība. GitHub repozitorijs, izmaiņu saglabāšana. | Izveido repozitoriju, saglabā (commit) un iesūta (push) savu kodu GitHub sistēmā. |
-| 10-004 | Mainīgie. Deklarēšana, inicializēšana, jēgpilni nosaukumi. | Deklarē un inicializē mainīgo, piešķir tam vērtību un veido jēgpilnu nosaukumu. |
-| 10-005 | Datu tipi. Vesels skaitlis, decimāldaļa, teksts, loģiskā vērtība. Tipu pārveide. | Nosaka mainīgā datu tipu un pārveido vērtību citā datu tipā. |
-| 10-006 | Standarta ievade un izvade. Formatēta izvade. | Nolasa datus no lietotāja un izvada rezultātu saprotamā formātā. |
-| 10-007 | Aritmētiskās darbības. Veselā dalīšana un atlikums. | Veic aprēķinus programmā, t. sk. lieto veselo dalīšanu un atlikumu. |
-| 10-008 | Praktikums: aprēķinu programmas. | Uzraksta programmu, kas nolasa datus, veic aprēķinu un izvada rezultātu. |
-| 10-009 | Salīdzināšanas operatori un loģiskās vērtības. | Pieraksta loģisku izteiksmi un nosaka tās vērtību. |
-| 10-010 | Zarošanās. Nosacījuma konstrukcija if–else. | Lieto zarošanās konstrukciju, lai programma pieņemtu lēmumu atkarībā no datiem. |
-| 10-011 | Vairāki nosacījumi. elif un ligzdoti nosacījumi. | Uzraksta programmu ar vairākiem savstarpēji izslēdzošiem nosacījumiem. |
-| 10-012 | Loģiskie operatori and, or, not. | Apvieno vairākus nosacījumus vienā loģiskā izteiksmē. |
-| 10-013 | Kļūdu paziņojumu lasīšana. Koda pieraksta stils un komentāri. | Izlasa kļūdas paziņojumu un izlabo kļūdu; noformē kodu atbilstoši labās prakses principiem. |
-| 10-014 | Pārbaudes darbs: mainīgie, datu tipi, ievade/izvade, zarošanās. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-001 | Programmēšanas jēdziens. Kursa uzbūve un vērtēšana. Ergonomiska darba vieta. | Nosauc, kas ir programmēšana un kur to lieto; iekārto savu darba vietu atbilstoši ergonomikas prasībām. |  |
+| 10-002 | Izstrādes vide. Python un koda redaktors. Pirmā programma. | Uzstāda un palaiž izstrādes vidi; uzraksta un izpilda programmu, kas izvada tekstu. |  |
+| 10-003 | Versiju vadība. GitHub repozitorijs, izmaiņu saglabāšana. | Izveido repozitoriju, saglabā (commit) un iesūta (push) savu kodu GitHub sistēmā. |  |
+| 10-004 | Mainīgie. Deklarēšana, inicializēšana, jēgpilni nosaukumi. | Deklarē un inicializē mainīgo, piešķir tam vērtību un veido jēgpilnu nosaukumu. |  |
+| 10-005 | Datu tipi. Vesels skaitlis, decimāldaļa, teksts, loģiskā vērtība. Tipu pārveide. | Nosaka mainīgā datu tipu un pārveido vērtību citā datu tipā. |  |
+| 10-006 | Standarta ievade un izvade. Formatēta izvade. | Nolasa datus no lietotāja un izvada rezultātu saprotamā formātā. |  |
+| 10-007 | Aritmētiskās darbības. Veselā dalīšana un atlikums. | Veic aprēķinus programmā, t. sk. lieto veselo dalīšanu un atlikumu. |  |
+| 10-008 | Praktikums: aprēķinu programmas. | Uzraksta programmu, kas nolasa datus, veic aprēķinu un izvada rezultātu. | **FV1** (dators) |
+| 10-009 | Salīdzināšanas operatori un loģiskās vērtības. | Pieraksta loģisku izteiksmi un nosaka tās vērtību. |  |
+| 10-010 | Zarošanās. Nosacījuma konstrukcija if–else. | Lieto zarošanās konstrukciju, lai programma pieņemtu lēmumu atkarībā no datiem. |  |
+| 10-011 | Vairāki nosacījumi. elif un ligzdoti nosacījumi. | Uzraksta programmu ar vairākiem savstarpēji izslēdzošiem nosacījumiem. |  |
+| 10-012 | Loģiskie operatori and, or, not. | Apvieno vairākus nosacījumus vienā loģiskā izteiksmē. |  |
+| 10-013 | Kļūdu paziņojumu lasīšana. Koda pieraksta stils un komentāri. | Izlasa kļūdas paziņojumu un izlabo kļūdu; noformē kodu atbilstoši labās prakses principiem. | **FV2** (papīrs) |
+| 10-014 | Pārbaudes darbs: mainīgie, datu tipi, ievade/izvade, zarošanās. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. | **SV1** |
 
 <!-- TABULA:BEIGAS -->
 

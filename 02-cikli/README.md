@@ -7,26 +7,26 @@ blokshēmā vai pseidokodā un realizēt to kodā.
 
 **Teorija un piemēri:** [`teorija.py`](teorija.py) · **Darba fails:** [`uzdevumi.py`](uzdevumi.py)
 **Pārbaudes darbi:** privātajā `sv-fv` repozitorijā
-**Noslēgums:** pārbaudes darbs 10-028
+**Noslēgums:** SV2 — papīra darbs (10-028)
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 02-cikli/README.md && python3 bin/darbafails.py 02-cikli -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-015 | Cikla jēdziens. Cikls `for` un funkcija `range()`. | Uzraksta `for` ciklu, kas atkārto darbību noteiktu reižu skaitu. |
-| 10-016 | Funkcijas `range()` parametri: sākums, beigas, solis. | Izmanto `range()` ar norādītām robežām un soli, lai iegūtu vajadzīgo skaitļu virkni. |
-| 10-017 | Uzkrājēja mainīgais. Summas, reizinājuma un skaita aprēķināšana ciklā. | Lieto uzkrājēja mainīgo, lai ciklā aprēķinātu summu, reizinājumu vai elementu skaitu. |
-| 10-018 | Praktikums: aprēķini ar `for` ciklu. | Patstāvīgi uzraksta programmu, kas ciklā apstrādā skaitļu virkni un izvada rezultātu. |
-| 10-019 | Cikls `while`. Cikla nosacījums un tā pārbaude. | Uzraksta `while` ciklu un pamato, kāpēc konkrētam uzdevumam tas ir piemērotāks par `for`. |
-| 10-020 | Cikls ar lietotāja ievadi. Ievades atkārtošana līdz derīgai vērtībai. | Uzraksta ciklu, kas atkārto ievades pieprasījumu, līdz lietotājs ievada derīgus datus. |
-| 10-021 | Cikla pārtraukšana ar `break` un soļa izlaišana ar `continue`. | Lieto `break` un `continue`, lai vadītu cikla izpildi. |
-| 10-022 | Datu validācija. Ievades pārbaude ciklā. | Uzraksta programmu, kas pārbauda ievades derīgumu un neļauj turpināt ar nederīgiem datiem. |
-| 10-023 | Ligzdoti cikli. Divdimensiju rakstu un tabulu izvade. | Uzraksta ligzdotu ciklu, kas izvada dotu rakstu vai tabulu. |
-| 10-024 | Algoritma shematiskais pieraksts: blokshēma un pseidokods. | Pieraksta algoritmu blokshēmā vai pseidokodā un realizē to kodā. |
-| 10-025 | Minimuma, maksimuma un skaita meklēšana ciklā. | Realizē pamatalgoritmus — atrod lielāko, mazāko un saskaita elementus pēc pazīmes. |
-| 10-026 | Praktikums: algoritmi ar cikliem. | Izvēlas uzdevumam piemērotu cikla veidu un realizē algoritmu patstāvīgi. |
-| 10-027 | Cikli: atkārtojums. Biežākās kļūdas un to novēršana. | Atpazīst un izlabo tipiskās cikla kļūdas svešā kodā. |
-| 10-028 | Pārbaudes darbs: cikli, uzkrājēji, ligzdoti cikli, algoritmi. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-015 | Cikla jēdziens. Cikls `for` un funkcija `range()`. | Uzraksta `for` ciklu, kas atkārto darbību noteiktu reižu skaitu. |  |
+| 10-016 | Funkcijas `range()` parametri: sākums, beigas, solis. | Izmanto `range()` ar norādītām robežām un soli, lai iegūtu vajadzīgo skaitļu virkni. |  |
+| 10-017 | Uzkrājēja mainīgais. Summas, reizinājuma un skaita aprēķināšana ciklā. | Lieto uzkrājēja mainīgo, lai ciklā aprēķinātu summu, reizinājumu vai elementu skaitu. |  |
+| 10-018 | Praktikums: aprēķini ar `for` ciklu. | Patstāvīgi uzraksta programmu, kas ciklā apstrādā skaitļu virkni un izvada rezultātu. | **FV3** (papīrs) |
+| 10-019 | Cikls `while`. Cikla nosacījums un tā pārbaude. | Uzraksta `while` ciklu un pamato, kāpēc konkrētam uzdevumam tas ir piemērotāks par `for`. |  |
+| 10-020 | Cikls ar lietotāja ievadi. Ievades atkārtošana līdz derīgai vērtībai. | Uzraksta ciklu, kas atkārto ievades pieprasījumu, līdz lietotājs ievada derīgus datus. |  |
+| 10-021 | Cikla pārtraukšana ar `break` un soļa izlaišana ar `continue`. | Lieto `break` un `continue`, lai vadītu cikla izpildi. |  |
+| 10-022 | Datu validācija. Ievades pārbaude ciklā. | Uzraksta programmu, kas pārbauda ievades derīgumu un neļauj turpināt ar nederīgiem datiem. |  |
+| 10-023 | Ligzdoti cikli. Divdimensiju rakstu un tabulu izvade. | Uzraksta ligzdotu ciklu, kas izvada dotu rakstu vai tabulu. |  |
+| 10-024 | Algoritma shematiskais pieraksts: blokshēma un pseidokods. | Pieraksta algoritmu blokshēmā vai pseidokodā un realizē to kodā. |  |
+| 10-025 | Minimuma, maksimuma un skaita meklēšana ciklā. | Realizē pamatalgoritmus — atrod lielāko, mazāko un saskaita elementus pēc pazīmes. |  |
+| 10-026 | Praktikums: algoritmi ar cikliem. | Izvēlas uzdevumam piemērotu cikla veidu un realizē algoritmu patstāvīgi. | **FV4** (dators) |
+| 10-027 | Cikli: atkārtojums. Biežākās kļūdas un to novēršana. | Atpazīst un izlabo tipiskās cikla kļūdas svešā kodā. |  |
+| 10-028 | Pārbaudes darbs: cikli, uzkrājēji, ligzdoti cikli, algoritmi. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. | **SV2** |
 
 <!-- TABULA:BEIGAS -->
 

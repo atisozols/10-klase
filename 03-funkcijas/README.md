@@ -11,24 +11,24 @@ programmatūras prasību specifikācijai, glabājot kodu versiju vadības sistē
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 03-funkcijas/README.md && python3 bin/darbafails.py 03-funkcijas -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-029 | Funkcijas jēdziens. Funkcijas definēšana un izsaukšana. | Definē funkciju bez parametriem un izsauc to programmā. |
-| 10-030 | Funkcijas parametri un argumenti. | Definē funkciju ar parametriem un padod tai vērtības izsaukuma brīdī. |
-| 10-031 | Atgriežamā vērtība. Atšķirība starp `return` un `print`. | Uzraksta funkciju, kas atgriež vērtību, un izmanto to aprēķinos. |
-| 10-032 | Vairāki parametri. Noklusējuma vērtības. | Lieto noklusējuma parametru vērtības un pamato, kad tās ir noderīgas. |
-| 10-033 | Praktikums: funkciju izstrāde un lietošana. | Patstāvīgi sadala uzdevumu funkcijās un realizē tās. |
-| 10-034 | Kompleksa uzdevuma sadalīšana mazākos posmos. | Sadala doto uzdevumu funkcijās un pamato sadalījumu. |
-| 10-035 | Lokāli un globāli mainīgie. | Skaidro, kur mainīgais ir pieejams, un izvairās no globālu mainīgo lietošanas funkcijās. |
-| 10-036 | Iebūvētās funkcijas. Programmēšanas valodas dokumentācijas lietošana. | Atrod dokumentācijā vajadzīgo funkciju un izmanto to savā programmā. |
-| 10-037 | Koda pieraksta stils. Komentāri un funkcijas apraksts. | Noformē kodu atbilstoši labās prakses principiem un apraksta funkciju ar komentāru. |
-| 10-038 | Versiju vadība komandrindā. Atvērtā koda licences. | Saglabā un iesūta izmaiņas komandrindā; izvēlas savam projektam licenci un pamato izvēli. |
-| 10-039 | Programmatūras prasību specifikācija: kas tā ir un kāpēc vajadzīga. | Skaidro, kas ir programmatūras prasību specifikācija un kāda informācija tajā ir. |
-| 10-040 | Specifikācijas lasīšana. Prasību pārvēršana funkciju sarakstā. | Izlasa specifikāciju un pieraksta, kādas funkcijas nepieciešamas tās izpildei. |
-| 10-041 | Programmas izstrāde pēc dotas specifikācijas. | Realizē specifikācijā aprakstīto funkcionalitāti un saglabā kodu repozitorijā. |
-| 10-042 | Programmas pabeigšana un pārbaude pret specifikāciju. | Salīdzina savu programmu ar specifikāciju un novērš neatbilstības. |
-| 10-043 | Pārbaudes darbs: programma pēc specifikācijas. | Patstāvīgi izstrādā programmu, kas atbilst dotai specifikācijai. |
-| 10-044 | Pārbaudes darbs: programma pēc specifikācijas. Pašpārbaude. | Pabeidz programmu un pārbauda tās atbilstību specifikācijai. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-029 | Funkcijas jēdziens. Funkcijas definēšana un izsaukšana. | Definē funkciju bez parametriem un izsauc to programmā. |  |
+| 10-030 | Funkcijas parametri un argumenti. | Definē funkciju ar parametriem un padod tai vērtības izsaukuma brīdī. |  |
+| 10-031 | Atgriežamā vērtība. Atšķirība starp `return` un `print`. | Uzraksta funkciju, kas atgriež vērtību, un izmanto to aprēķinos. |  |
+| 10-032 | Vairāki parametri. Noklusējuma vērtības. | Lieto noklusējuma parametru vērtības un pamato, kad tās ir noderīgas. |  |
+| 10-033 | Praktikums: funkciju izstrāde un lietošana. | Patstāvīgi sadala uzdevumu funkcijās un realizē tās. | **FV5** (dators) |
+| 10-034 | Kompleksa uzdevuma sadalīšana mazākos posmos. | Sadala doto uzdevumu funkcijās un pamato sadalījumu. |  |
+| 10-035 | Lokāli un globāli mainīgie. | Skaidro, kur mainīgais ir pieejams, un izvairās no globālu mainīgo lietošanas funkcijās. |  |
+| 10-036 | Iebūvētās funkcijas. Programmēšanas valodas dokumentācijas lietošana. | Atrod dokumentācijā vajadzīgo funkciju un izmanto to savā programmā. |  |
+| 10-037 | Koda pieraksta stils. Komentāri un funkcijas apraksts. | Noformē kodu atbilstoši labās prakses principiem un apraksta funkciju ar komentāru. |  |
+| 10-038 | Versiju vadība komandrindā. Atvērtā koda licences. | Saglabā un iesūta izmaiņas komandrindā; izvēlas savam projektam licenci un pamato izvēli. |  |
+| 10-039 | Programmatūras prasību specifikācija: kas tā ir un kāpēc vajadzīga. | Skaidro, kas ir programmatūras prasību specifikācija un kāda informācija tajā ir. |  |
+| 10-040 | Specifikācijas lasīšana. Prasību pārvēršana funkciju sarakstā. | Izlasa specifikāciju un pieraksta, kādas funkcijas nepieciešamas tās izpildei. | **FV6** (papīrs) |
+| 10-041 | Programmas izstrāde pēc dotas specifikācijas. | Realizē specifikācijā aprakstīto funkcionalitāti un saglabā kodu repozitorijā. |  |
+| 10-042 | Programmas pabeigšana un pārbaude pret specifikāciju. | Salīdzina savu programmu ar specifikāciju un novērš neatbilstības. |  |
+| 10-043 | Pārbaudes darbs: programma pēc specifikācijas. | Patstāvīgi izstrādā programmu, kas atbilst dotai specifikācijai. | **SV3** |
+| 10-044 | Pārbaudes darbs: programma pēc specifikācijas. Pašpārbaude. | Pabeidz programmu un pārbauda tās atbilstību specifikācijai. | **SV3** |
 
 <!-- TABULA:BEIGAS -->
 

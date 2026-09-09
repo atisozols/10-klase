@@ -11,26 +11,26 @@ un apstrādāt tajā glabātos datus ar cikliem un pamatalgoritmiem.
 
 <!-- TABULA:SAKUMS · pēc izmaiņām: python3 bin/tabula.py 04-saraksti-un-vardnicas/README.md && python3 bin/darbafails.py 04-saraksti-un-vardnicas -->
 
-| Nr. | Tēma | Sasniedzamais rezultāts |
-| --- | --- | --- |
-| 10-045 | Saraksta jēdziens. Saraksta izveide un elementu indeksēšana. | Izveido sarakstu un piekļūst tā elementiem pēc indeksa. |
-| 10-046 | Elementu pievienošana, ievietošana un izņemšana. | Papildina un maina sarakstu ar `append`, `insert`, `remove` un `pop`. |
-| 10-047 | Saraksta sagriešana (slicing). | Iegūst saraksta daļu ar sagriešanu, norādot robežas un soli. |
-| 10-048 | Saraksta apstaigāšana ar ciklu. | Apstaigā sarakstu ar `for` ciklu un apstrādā katru elementu. |
-| 10-049 | Praktikums: sarakstu apstrāde. | Patstāvīgi apstrādā sarakstā glabātus datus un izvada rezultātu. |
-| 10-050 | Elementa meklēšana sarakstā. | Pārbauda, vai elements ir sarakstā, un atrod tā pozīciju. |
-| 10-051 | Minimums, maksimums, summa un vidējais saraksta elementiem. | Realizē pamatalgoritmus gan ar ciklu, gan ar iebūvētajām funkcijām. |
-| 10-052 | Saraksta kārtošana ar `sort()` un `sorted()`. | Sakārto sarakstu un skaidro atšķirību starp `sort()` un `sorted()`. |
-| 10-053 | Saraksta veidošana ciklā no lietotāja ievades. | Uzkrāj lietotāja ievadītos datus sarakstā un apstrādā tos pēc ievades beigām. |
-| 10-054 | Ligzdoti saraksti. Tabulas veida dati. | Glabā tabulas veida datus ligzdotā sarakstā un piekļūst tiem ar diviem indeksiem. |
-| 10-055 | Vārdnīcas jēdziens. Atslēga un vērtība. | Izveido vārdnīcu un piekļūst vērtībai pēc atslēgas. |
-| 10-056 | Ierakstu pievienošana, mainīšana un dzēšana vārdnīcā. | Papildina un maina vārdnīcu; pārbauda atslēgas esamību. |
-| 10-057 | Vārdnīcas apstaigāšana ar ciklu. | Apstaigā vārdnīcu un apstrādā gan atslēgas, gan vērtības. |
-| 10-058 | Biežuma skaitīšana ar vārdnīcu. | Saskaita elementu biežumu, izmantojot vārdnīcu. |
-| 10-059 | Praktikums: vārdnīcu lietošana. | Patstāvīgi izvēlas un lieto vārdnīcu datu apstrādes uzdevumā. |
-| 10-060 | Datu struktūras izvēle uzdevumam. | Izvēlas uzdevumam piemērotu datu struktūru un pamato izvēli. |
-| 10-061 | Saraksti un vārdnīcas: atkārtojums. Kods ar roku. | Atkārto bloka jēdzienus un vingrinās rakstīt kodu ar roku. |
-| 10-062 | Pārbaudes darbs: saraksti, vārdnīcas, datu apstrādes algoritmi. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. |
+| Nr. | Tēma | Sasniedzamais rezultāts | Pārbaude |
+| --- | --- | --- | --- |
+| 10-045 | Saraksta jēdziens. Saraksta izveide un elementu indeksēšana. | Izveido sarakstu un piekļūst tā elementiem pēc indeksa. |  |
+| 10-046 | Elementu pievienošana, ievietošana un izņemšana. | Papildina un maina sarakstu ar `append`, `insert`, `remove` un `pop`. |  |
+| 10-047 | Saraksta sagriešana (slicing). | Iegūst saraksta daļu ar sagriešanu, norādot robežas un soli. |  |
+| 10-048 | Saraksta apstaigāšana ar ciklu. | Apstaigā sarakstu ar `for` ciklu un apstrādā katru elementu. |  |
+| 10-049 | Praktikums: sarakstu apstrāde. | Patstāvīgi apstrādā sarakstā glabātus datus un izvada rezultātu. | **FV7** (dators) |
+| 10-050 | Elementa meklēšana sarakstā. | Pārbauda, vai elements ir sarakstā, un atrod tā pozīciju. |  |
+| 10-051 | Minimums, maksimums, summa un vidējais saraksta elementiem. | Realizē pamatalgoritmus gan ar ciklu, gan ar iebūvētajām funkcijām. |  |
+| 10-052 | Saraksta kārtošana ar `sort()` un `sorted()`. | Sakārto sarakstu un skaidro atšķirību starp `sort()` un `sorted()`. |  |
+| 10-053 | Saraksta veidošana ciklā no lietotāja ievades. | Uzkrāj lietotāja ievadītos datus sarakstā un apstrādā tos pēc ievades beigām. |  |
+| 10-054 | Ligzdoti saraksti. Tabulas veida dati. | Glabā tabulas veida datus ligzdotā sarakstā un piekļūst tiem ar diviem indeksiem. |  |
+| 10-055 | Vārdnīcas jēdziens. Atslēga un vērtība. | Izveido vārdnīcu un piekļūst vērtībai pēc atslēgas. |  |
+| 10-056 | Ierakstu pievienošana, mainīšana un dzēšana vārdnīcā. | Papildina un maina vārdnīcu; pārbauda atslēgas esamību. |  |
+| 10-057 | Vārdnīcas apstaigāšana ar ciklu. | Apstaigā vārdnīcu un apstrādā gan atslēgas, gan vērtības. |  |
+| 10-058 | Biežuma skaitīšana ar vārdnīcu. | Saskaita elementu biežumu, izmantojot vārdnīcu. |  |
+| 10-059 | Praktikums: vārdnīcu lietošana. | Patstāvīgi izvēlas un lieto vārdnīcu datu apstrādes uzdevumā. | **FV8** (papīrs) |
+| 10-060 | Datu struktūras izvēle uzdevumam. | Izvēlas uzdevumam piemērotu datu struktūru un pamato izvēli. |  |
+| 10-061 | Saraksti un vārdnīcas: atkārtojums. Kods ar roku. | Atkārto bloka jēdzienus un vingrinās rakstīt kodu ar roku. |  |
+| 10-062 | Pārbaudes darbs: saraksti, vārdnīcas, datu apstrādes algoritmi. | Demonstrē bloka sasniedzamos rezultātus patstāvīgā darbā. | **SV4** |
 
 <!-- TABULA:BEIGAS -->
 
