@@ -13,9 +13,9 @@
 
 # 1. Uzraksti programmu, kas izvada trīs rindas: savu vārdu, klasi un skolu.
 
-print("Atis")
-print("Tukuma Raiņa Valsts ģimnāzija")
-print("12.c")
+# print("Atis")
+# print("Tukuma Raiņa Valsts ģimnāzija")
+# print("12.c")
 
 # 2. Uzraksti programmu, kas izvada savu vizītkarti rāmītī no zvaigznītēm:
 #    **********
@@ -23,10 +23,10 @@ print("12.c")
 #    * 12.c   *
 #    **********
 
-print("**********")
-print("* Atis   *") 
-print("* 12.c   *")
-print("**********")
+# print("**********")
+# print("* Atis   *") 
+# print("* 12.c   *")
+# print("**********")
 
 
 # 3. ★ Izvadi ASCII zīmējumu (māju, eglīti vai kaķi), kas aizņem vismaz 6 rindas. Atstarpēm
@@ -63,40 +63,42 @@ print("**********")
 # 7. Izveido mainīgos savam vārdam, vecumam un vidējai atzīmei. Izvadi katru atsevišķā rindā
 #    tā, lai izvadē būtu redzams arī paskaidrojums, piemēram Vecums: 16.
 
-vecums = 26
-print("Vecums:", vecums)
-print(f"Vecums: {vecums}")
+# vecums = 26
+# print("Vecums", vecums, "teksts turpinās")
+# print(f"Vecums: {vecums}")
 
 # 8. Doti a = 7 un b = 3. Izvadi to summu, starpību un reizinājumu, katru jaunā rindā.
 
-a = 7
-b = 3
-print(a + b)
-print(a - b)
-print(a * b)
+# a = 7
+# b = 3
+# print(a + b)
+# print(a - b)
+# print(a * b)
 
 # 9. Programmā ir nosaukumi x, dat1, TEMP, mansSkaitlis, n. Katram izdomā jēgpilnu
 #    nosaukumu mūsu stilā un pieraksti komentārā, ko tas glabā.
 
-vecums = 16 # nevis x
-datoraMarka = "Apple" # nevis dat1
-TEMPERATURA = 13 # nevis TEMP
-speletajaNumurs = 5 # nevis mansSkaitlis
-skolenuSkaits = 13 # nevis n
+# vecums = 16 # nevis x
+# datoraMarka = "Apple" # nevis dat1
+# TEMPERATURA = 13 # nevis TEMP
+# speletajaNumurs = 5 # nevis mansSkaitlis
+# skolenuSkaits = 13 # nevis n
 
 # 10. Izveido mainīgo krajumi = 250. Pieskaiti tam 40, tad atņem 75, izvadot rezultātu pēc
 #    katras darbības.
 
-krajumi = 250
-krajumi = krajumi + 40
-krajumi = krajumi - 75
-print(krajumi)
+# krajumi = 250
+# krajumi = krajumi + 40
+# krajumi = krajumi - 75
+# print(krajumi)
 
 # 11. ★ Doti a = 5 un b = 9. Samaini to vērtības vietām, neizmantojot trešo mainīgo.
 
-
-
-
+# a = 5
+# b = 9
+# print(a, b)
+# a, b = b, a
+# print(a, b)
 
 # ----------------------------------------------------------
 # 10-005 · Datu tipi
@@ -104,32 +106,36 @@ print(krajumi)
 
 # 12. Izveido pa vienam mainīgajam katram no četriem tipiem. Izvadi katra vērtību un tipu ar type().
 
+# inventory = 23
+# koeficients = 7.4
+# status = "paid"
+# found = True
 
+# print(f"{inventory} datu tips ir {type(inventory)}")
 
+# print(type(koeficients))
+# print(type(status))
+# print(type(found))
 
 # 13. Dots teksts = "125". Pārveido to par veselu skaitli, pieskaiti 25 un izvadi rezultātu.
 
-
-
+# teksts = "125"
+# skaitlis = int(teksts)
+# skaitlis = skaitlis + 25
+# print(skaitlis)
 
 # 14. Programma satur kļūdu. Paskaidro komentārā, kāpēc tā nestrādā, un izlabo:
-#    vecums = input("Cik tev gadu? ")
-#    print("Pēc gada tev būs " + vecums + 1)
 
-
-
+# vecums = int(input("Cik tev gadu? "))
+# print(f"Pēc gada tev būs {vecums + 1}")
 
 # 15. Dots cena = 4.678. Izvadi to, noapaļotu līdz diviem cipariem, formātā Cena: 4.68 EUR.
 
-
-
+# cena = 4.678
+# print(f"{round(cena, 2)}")
 
 # 16. ★ Kas notiek, izpildot int("3.7")? Atrodi dokumentācijā, kāpēc, un pieraksti komentārā.
 #    Tad uzraksti rindu, kas tomēr iegūst skaitli 3 no virknes "3.7".
-
-
-
-
 
 # ----------------------------------------------------------
 # 10-006 · Ievade un izvade
@@ -167,9 +173,6 @@ print(krajumi)
 #    Sviests        4.20
 
 
-
-
-
 # ----------------------------------------------------------
 # 10-007 · Aritmētiskās darbības
 # ----------------------------------------------------------
@@ -202,9 +205,13 @@ print(krajumi)
 
 # 28. ★ Programma prasa sekunžu skaitu un izvada to formātā 2 h 15 min 30 s.
 
+# s = int(input("ievadi sekundes: "))
+# h = s // 3600
+# atlikums_pec_h = s % 3600
+# m = atlikums_pec_h // 60
+# s = atlikums_pec_h % 60
 
-
-
+# print(f"{h}h {m}m {s}s")
 
 # ----------------------------------------------------------
 # 10-008 · Praktikums: aprēķinu programmas
@@ -242,35 +249,37 @@ print(krajumi)
 # 33. Pieraksti kā loģiskas izteiksmes un izvadi vērtības: (a) 15 ir lielāks par 10;
 #    (b) 7 nav vienāds ar 7.0; (c) "abc" ir vienāds ar "ABC".
 
-
-
+# a = 15 > 10
+# b = 7 != 7.0
+# c = "abc" == "ABC"
+# print(a, b, c)
 
 # 34. Programma prasa skaitli un izvada True vai False atkarībā no tā, vai tas ir pāra.
 
-
-
+# skaitlis = int(input("skaitlis: "))
+# print(skaitlis % 2 == 0)
 
 # 35. Programma prasa divus skaitļus un izvada, vai pirmais dalās ar otro bez atlikuma.
 
 
 
-
 # 36. Nepalaižot programmu, pieraksti, ko izvadīs katra rinda. Tad pārbaudi:
-#    print(5 > 3)
-#    print(5 >= 5)
-#    print(10 % 3 == 1)
-#    print("a" < "b")
-#    print(not (4 > 2))
-
-
+# print(5 > 3)
+# print(5 >= 5)
+# print(10 % 3 == 1)
+# print("a" < "b")
+# print(not (4 > 2))
 
 
 # 37. ★ Pieraksti vienu izteiksmi, kas nosaka, vai gads ir garais gads (dalās ar 4, bet ne
 #    ar 100, izņemot gadījumu, kad dalās ar 400).
 
+y = 2400
 
+izteiksme1 = y % 4 == 0 and y % 100 != 0
+izteiksme2 = y % 4 == 0 and y % 100 == 0 and y % 400 == 0
 
-
+print(izteiksme1 or izteiksme2)
 
 # ----------------------------------------------------------
 # 10-010 · Zarošanās if–else
@@ -289,19 +298,25 @@ print(krajumi)
 # 40. Programma prasa paroli. Ja tā ir garāka par 8 simboliem, izvada `Parole ir pietiekami
 #    gara`, citādi — cik simbolu vēl trūkst.
 
+parole = input("ievadi paroli: ")
 
-
+if len(parole) == 8:
+    print("Vēl trūkst 1 simbols")
+elif len(parole) > 8:
+    print("Parole ir pietiekami gara")
+else:
+    print(f"Vēl trūkst {9 - len(parole)} simboli")
 
 # 41. Programma prasa divus skaitļus un izvada lielāko. Ja tie vienādi — Skaitļi ir vienādi.
 
+skaitlis1 = int(input("ievadi skaitli:"))
+skaitlis2 = int(input("ievadi skaitli:"))
 
-
+if skaitlis1 > skaitlis2:
+    print()
 
 # 42. ★ Programma prasa trīs malu garumus un nosaka, vai no tām var izveidot trijstūri
 #    (katras divas malas kopā garākas par trešo).
-
-
-
 
 
 # ----------------------------------------------------------

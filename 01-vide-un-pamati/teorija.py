@@ -41,8 +41,8 @@ PVN_LIKME = 0.21
 # print(vecums)
 
 # Vērtību var nomainīt jebkurā brīdī — tāpēc jau tas ir "mainīgais":
-vecums = vecums + 1
-print(vecums)
+# vecums = vecums + 1
+# print(vecums)
 # print(vards)
 
 # ============================================================
@@ -131,13 +131,14 @@ ir_skolens = True    # bool
 # UZMANĪBU:  =  piešķir vērtību
 #            == salīdzina
 
-# print(5 > 3)
+# nosacijums = 5 < 3
+# print(nosacijums)
 # print(5 == 5.0)
 # print("Anna" == "anna")   # False — lielie burti ir svarīgi
 
 temperatura = 18
-# ir_silts = temperatura > 20
-# print(ir_silts)
+ir_silts = temperatura > 20
+print(ir_silts)
 
 
 # ============================================================
@@ -153,6 +154,7 @@ temperatura = 18
 # Atkāpe (4 atstarpes) NAV noformējums — tā pasaka Python, kas ietilpst
 # iekšā. Ja atkāpe ir nepareiza, programma strādās nepareizi vai neies.
 
+# temperatura = 12
 # if temperatura > 20:
 #     print("Silts")
 # else:
@@ -169,14 +171,25 @@ temperatura = 18
 # elif = "citādi, ja". Pārbaudes notiek PĒC KĀRTAS un apstājas pie
 # pirmās, kas ir True. Tāpēc secība ir svarīga.
 
-# if temperatura > 25:
-#     print("Karsts")
-# elif temperatura > 15:
-#     print("Silts")
-# elif temperatura > 5:
-#     print("Vēss")
-# else:
-#     print("Auksts")
+if temperatura > 25:
+    print("Karsts")
+elif temperatura > 15:
+    print("Silts")
+elif temperatura > 5:
+    print("Vēss")
+else:
+    print("Auksts")
+
+if temperatura > 25:
+    print("Karsts")
+else:
+    if temperatura > 15:
+        print("Silts")
+    else:
+        if temperatura > 5:
+            print("Vēss")
+        else:
+            print("Auksts")
 
 # Salīdzini ar šo — kā atšķiras rezultāts un kāpēc?
 # if temperatura > 25:
