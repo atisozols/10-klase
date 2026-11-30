@@ -53,10 +53,14 @@ npx md-to-pdf 10-klase/sv/sv1-a.md --config-file pdf-config.js
 
 ## Vērtējuma veidošanās
 
-| Darbs | Īpatsvars |
-| --- | --- |
-| SV1–SV6 (6 pārbaudes darbi) | 80 % |
-| Noslēguma projekts (bloks 06) | 20 % |
+| Darbs | Tēma | Īpatsvars |
+| --- | --- | --- |
+| SV1 | Darba vide, Git, mainīgie un zarošanās, izpildes izsekošana | 16 % |
+| SV2 | Cikli un algoritmiskā domāšana, kļūdu atrašana kodā | 16 % |
+| SV3 | Funkcijas un koda stils, programma pēc specifikācijas | 16 % |
+| SV4 | Saraksti un vārdnīcas, indeksēšana un izpildes izsekošana | 16 % |
+| SV5 | Simbolu virknes un datnes, kļūdu atrašana kodā | 16 % |
+| SV6 | Testēšana un atkļūdošana, noslēguma projekts un aizstāvēšana | 20 % |
 
 ## Snieguma līmeņu apraksts (SLA)
 

@@ -15,15 +15,14 @@
 # range(5) dod skaitļus 0, 1, 2, 3, 4 — PIECI skaitļi, bet
 # pēdējais ir 4, nevis 5. Šī ir visbiežākā kļūda visā blokā.
 
-# for i in range(5):
+# for i in range(500):
 #     print(i)
 
 # Cikla mainīgais i eksistē tikai cikla laikā un katrā solī maina vērtību.
 # Ja pati vērtība nav vajadzīga, to var neizmantot:
 
-# for i in range(3):
+# for _ in range(3):
 #     print("Sveiks!")
-
 
 # ============================================================
 # 2. range() AR ROBEŽĀM UN SOLI                        [10-016]
@@ -42,8 +41,8 @@
 #     print(i)
 
 # Ja gribam skaitļus LĪDZ n IESKAITOT, jāraksta range(1, n + 1):
-# n = 7
-# for i in range(1, n + 1):
+# n = int(input("n: "))
+# for i in range(1, n):
 #     print(i)
 
 
@@ -54,14 +53,14 @@
 # Tas jāizveido PIRMS cikla — ja to izveido ciklā, tas katrā solī
 # atgriežas sākumstāvoklī un rezultāts ir nepareizs.
 
-# summa = 0                     # sākumvērtība summai ir 0
-# for i in range(1, 101):
-#     summa = summa + i         # var rakstīt arī:  summa += i
-# print(summa)                  # 5050
+summa = 0                     # sākumvērtība summai ir 0
+for i in range(1, 101):
+    summa = summa + i         # var rakstīt arī:  summa += i
+print(summa)                  # 5050
 
 # reizinajums = 1               # reizinājumam sākumvērtība ir 1, ne 0!
 # for i in range(1, 6):
-#     reizinajums *= i
+#     reizinajums *= i          # reizinajums = reizinajums * i
 # print(reizinajums)            # 120
 
 # skaits = 0                    # skaitītājs — cik reižu kaut kas notika
@@ -69,7 +68,6 @@
 #     if i % 7 == 0:
 #         skaits += 1
 # print(skaits)
-
 
 # ============================================================
 # 4. while CIKLS                                       [10-019]
@@ -120,14 +118,20 @@
 #   continue  — izlaiž atlikušo soli un iet uz nākamo
 
 # for i in range(1, 101):
+#     print(i)
 #     if i % 7 == 0 and i % 11 == 0:
 #         print(f"Atradu: {i}")
 #         break                  # atradām, nav jēgas meklēt tālāk
+# print("gatavs")
 
 # for i in range(1, 21):
 #     if i % 3 == 0:
 #         continue               # trijniekus izlaižam
 #     print(i)
+
+# for i in range(1, 21):
+#     if i % 3 != 0:              # trijniekus izlaižam
+#         print(i)
 
 # Piezīme: gandrīz vienmēr to pašu var uzrakstīt arī bez break un continue.
 # Izvēlies to variantu, kurš ir vieglāk lasāms.
